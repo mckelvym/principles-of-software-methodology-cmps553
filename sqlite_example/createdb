@@ -1,0 +1,12 @@
+DROP TABLE User;
+DROP TABLE Post;
+CREATE TABLE User ("name" STRING, "password" STRING, "userID" INTEGER PRIMARY KEY );
+CREATE TABLE Post("content" STRING, "author" INTEGER, "timeCreated" REAL);
+CREATE TRIGGER insert_t1_timeEnter AFTER INSERT ON Post
+BEGIN
+   UPDATE Post SET timeCreated = DATETIME('NOW')  WHERE rowid = new.rowid;
+END;
+INSERT INTO User (name, password, userID) VALUES ("arun", "doc", 1);
+INSERT INTO User (name, password, userID) VALUES ("boisy", "bud", 2);
+INSERT INTO Post(content, author) VALUES ("Anyone seen my glasses?", 1);
+INSERT INTO Post(content, author) VALUES ("Looking for Gumbo Recipes", 2);
