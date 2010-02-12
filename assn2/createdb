@@ -1,0 +1,13 @@
+drop table quotations;
+create table quotations (
+	id				integer primary key autoincrement,
+	insertion_date	REAL,
+	category		varchar(50),
+	author_name		varchar(50),
+	quotation		varchar(400)
+);
+CREATE TRIGGER insert_creation_date AFTER INSERT ON quotations
+BEGIN
+   UPDATE quotations SET insertion_date = DATETIME('NOW')  WHERE rowid = new.rowid;
+END;
+insert into quotations (category, author_name, quotation) values ('Star Wars', 'Yoda', 'Do or do not. There is no try.');
