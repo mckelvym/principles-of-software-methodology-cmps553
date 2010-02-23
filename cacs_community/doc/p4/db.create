@@ -1,0 +1,201 @@
+CREATE TABLE user (
+	id INTEGER PRIMARY KEY,
+	firstname VARCHAR(50),
+	lastname VARCHAR(50),
+	email VARCHAR(100),
+	password VARCHAR(50),
+	type VARCHAR(20),
+	authority VARCHAR(20),
+	alt_email VARCHAR(100),
+	phone VARCHAR(15),
+	aliases VARCHAR(250),
+	helpfulness INTEGER,
+	num_posts INTEGER,
+	show_email BOOLEAN,
+	notify BOOLEAN
+);
+
+CREATE TABLE organization (
+	name VARCHAR(100) PRIMARY KEY,
+	description VARCHAR(500),
+	tags VARCHAR(500)
+);
+
+CREATE TABLE content (
+	id INTEGER PRIMARY KEY,
+	type VARCHAR(10),
+	parent_id INTEGER,
+	helpfulness INTEGER,
+	create_date DATE,
+	last_edit_date DATE,
+	last_editor INTEGER,
+	published BOOLEAN,
+	title VARCHAR(100),
+	tags VARCHAR(500),
+	body TEXT,
+	for_org VARCHAR(100),
+	FOREIGN KEY (last_editor) REFERENCES user(id),
+	FOREIGN KEY (for_org) REFERENCES organization(name),
+	FOREIGN KEY (parent_id) REFERENCES content(id)
+);
+
+CREATE TABLE courses (
+	id VARCHAR(10) PRIMARY KEY,
+	name VARCHAR(50)
+);
+
+CREATE TABLE category (
+	id INTEGER PRIMARY KEY,
+	name VARCHAR(50),
+	parent_id INTEGER,
+	FOREIGN KEY (parent_id) REFERENCES category(id)
+);
+
+CREATE TABLE user_profile (
+	user_id INTEGER PRIMARY KEY,
+	city VARCHAR(100),
+	state VARCHAR(100),
+	country VARCHAR(100),
+	interests VARCHAR(2000),
+	research_interests VARCHAR(2000),
+	url VARCHAR(250),
+	birthdate DATE,
+	first_year_cacs INTEGER,
+	about VARCHAR(2000),
+	future_plans VARCHAR(1000),
+	office_hours VARCHAR(250),
+	FOREIGN KEY (user_id) REFERENCES user(id)
+);
+
+CREATE TABLE user_student_profile (
+	user_id INTEGER PRIMARY KEY,
+	degree VARCHAR(10),
+	grad_year INTEGER,
+	advisor VARCHAR(50),
+	FOREIGN KEY (user_id) REFERENCES user(id)
+);
+
+CREATE TABLE user_employment (
+	user_id INTEGER PRIMARY KEY,
+	start_date DATE,
+	end_date DATE,
+	company VARCHAR(100),
+	title VARCHAR(100),
+	description VARCHAR(250),
+	FOREIGN KEY (user_id) REFERENCES user(id)
+);
+
+CREATE TABLE user_education (
+	user_id INTEGER PRIMARY KEY,
+	grad_date DATE,
+	degree VARCHAR(50),
+	institution VARCHAR(100),
+	description VARCHAR(250),
+	FOREIGN KEY (user_id) REFERENCES user(id)
+);
+
+CREATE TABLE user_publications (
+	user_id INTEGER PRIMARY KEY,
+	title VARCHAR(100),
+	pub_date DATE,
+	description VARCHAR(250),
+	FOREIGN KEY (user_id) REFERENCES user(id)
+);
+
+CREATE TABLE user_organizations (
+	user_id INTEGER,
+	org_name VARCHAR(100),
+	PRIMARY KEY (user_id, org_name),
+	FOREIGN KEY (user_id) REFERENCES user(id),
+	FOREIGN KEY (org_name) REFERENCES organization(name)
+);
+
+CREATE TABLE user_courses (
+	user_id INTEGER,
+	course_id VARCHAR(10),
+	PRIMARY KEY (user_id, course_id),
+	FOREIGN KEY (user_id) REFERENCES user(id),
+	FOREIGN KEY (course_id) REFERENCES courses(id)
+);
+
+CREATE TABLE user_course_with (
+	user1_id INTEGER,
+	user2_id INTEGER,
+	course_id VARCHAR(10),
+	PRIMARY KEY (user1_id, user2_id, course_id),
+	FOREIGN KEY (user1_id) REFERENCES user(id),
+	FOREIGN KEY (user2_id) REFERENCES user(id),
+	FOREIGN KEY (course_id) REFERENCES courses(id)
+);
+
+CREATE TABLE user_subscribes_user (
+	subscriber INTEGER,
+	subscribee INTEGER,
+	PRIMARY KEY (subscriber, subscribee),
+	FOREIGN KEY (subscriber) REFERENCES user(id),
+	FOREIGN KEY (subscribee) REFERENCES user(id)
+);
+
+CREATE TABLE user_subscribes_org (
+	subscriber INTEGER,
+	org_name VARCHAR(100),
+	PRIMARY KEY (subscriber, org_name),
+	FOREIGN KEY (subscriber) REFERENCES user(id),
+	FOREIGN KEY (org_name) REFERENCES organization(name)
+);
+	
+CREATE TABLE user_subscribes_content (
+	user_id INTEGER,
+	content_id INTEGER,
+	PRIMARY KEY (user_id, content_id),
+	FOREIGN KEY (user_id) REFERENCES user(id),
+	FOREIGN KEY (content_id) REFERENCES content(id)
+);
+
+CREATE TABLE authored (
+	user_id INTEGER,
+	content_id INTEGER,
+	PRIMARY KEY (user_id, content_id),
+	FOREIGN KEY (user_id) REFERENCES user(id),
+	FOREIGN KEY (content_id) REFERENCES content(id)
+);
+
+CREATE TABLE read (
+	user_id INTEGER,
+	content_id INTEGER,
+	read_date DATE,
+	PRIMARY KEY (user_id, content_id),
+	FOREIGN KEY (user_id) REFERENCES user(id),
+	FOREIGN KEY (content_id) REFERENCES content(id)
+);
+
+CREATE TABLE bookmarked (
+	user_id INTEGER,
+	content_id INTEGER,
+	PRIMARY KEY (user_id, content_id),
+	FOREIGN KEY (user_id) REFERENCES user(id),
+	FOREIGN KEY (content_id) REFERENCES content(id)
+);
+
+CREATE TABLE user_likes_content (
+	user_id INTEGER,
+	content_id INTEGER,
+	likes BOOLEAN,
+	PRIMARY KEY (user_id, content_id),
+	FOREIGN KEY (user_id) REFERENCES user(id),
+	FOREIGN KEY (content_id) REFERENCES content(id)
+);
+
+CREATE TABLE summary (
+	content_id INTEGER PRIMARY KEY,
+	summary VACHAR(250),
+	FOREIGN KEY (content_id) REFERENCES content(id)
+);
+
+CREATE TABLE content_category (
+	content_id INTEGER,
+	category_id INTEGER,
+	PRIMARY KEY (content_id, category_id),
+	FOREIGN KEY (content_id) REFERENCES content(id),
+	FOREIGN KEY (category_id) REFERENCES category(id)
+);

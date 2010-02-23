@@ -1,0 +1,10 @@
+Please submit a design document of your user/user group/content database schema that was discussed and designed in class on February 18th.
+
+This document should include diagrams of your tables, their members and types, and their relationships to other tables. 
+Please provide a description of each table and a brief description of each data member.
+
+Submission requirement: create a 'public_html/553/projects/docs' folder in the team leader's account and place the document there. 
+Please insure that the document is in a common format such as PDF, doc, etc. This is a group assignment.
+
+Expect that your design may change slightly as you develop your project, so keep your document file in version control so that you 
+can make changes as things progress.
