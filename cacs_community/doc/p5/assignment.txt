@@ -1,0 +1,26 @@
+Greenspun, Chapter User Registration and Data Management.
+
+Exercise 3: Design page flow for User Registration and Administration
+(This will be done and presented in the class. But you need to also
+scan your design and submit it.)
+Exercise 4: Develop User Registration pages
+Exercise 5: Develop Administration pages
+
+* Make sure all PHP pages have a "view source" link/button.
+
+
+Submission Requirement:
+
+1) Place the documents for Ex 3 in public_html/553/project/docs account of the team_leader
+
+2) Upload the documents, php files, databases, etc. on Moodle.
+(in the team_leader's account)
+
+3) Make the pages for 4 and 5 accessible from the team_leader's page:
+
+project/p5
+
+Have two pre-registered users: user@gmail.com and admin@gmail.com
+with passwords 'user' and 'admin', respectively.
+
+(Make sure you do not change the code/data on this page after submission.)
