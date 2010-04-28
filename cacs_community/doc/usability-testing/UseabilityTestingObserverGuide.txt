@@ -1,0 +1,20 @@
+ * Watch for any problems performing tasks.
+ * Note any confusion they might have.
+ * Note ease or difficulty of completing tasks.
+
+
+ 1. Registering
+ 1. Logging In
+ 1. Sorting
+  1. Category page
+  1. Thread view page
+ 1. Replying to a post
+  * Note how they reply (Click reply link, reply form at bottom of page,etc.)
+ 1. Helpfulness
+ 1. Liking / Disliking
+ 1. Search
+  * Note which search form or link is used.
+  1. Forum
+  1. User
+ 1. Starting a new thread
+ 1. Resetting password

@@ -1,0 +1,28 @@
+Intro Demographics Survey
+
+Participant Number: 
+
+Are you planning to attend graduate school?
+
+	yes
+
+	no
+
+If yes to the above question, are you planning to attend CACS?
+
+	yes
+
+	no
+
+Do you have a field of study you are interested in?
+
+	yes
+
+	no
+
+If yes to the above question, what is it?
+
+
+
+
+What level experience do you have with forums?

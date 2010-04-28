@@ -1,0 +1,30 @@
+= Scenarios =
+
+ * You want to learn more about CACS, so you go to the forums to look for helpful threads. 
+ * You can't find the information you were searching for, so you ask your question.
+  * "How long does it take to get a Master's?"
+  * "How long does it take to get a PhD"
+  * "How many research labs are there?"
+  * "How much does a research assistant get paid?"
+  * "How many hours a week does a research assistant have to work?"
+ * You want to put a page with your resume on the CACS website, but you don't know where to start. So you search the forums for information on where to start. Once you find the information you wanted, how can you make it easier for others to find that information?
+ * While browsing the forum, you find a question asking what your favorite undergraduate class was, so you decide to participate in the discussion.
+ * You forget your password to the website, so you try to reset it.
+ * You want to know if your friend "Johnathon Sarsguard" is on the website and actively contributing, so you look for his profile.
+
+= Feature testing =
+
+ 1. Registering
+ 1. Logging In
+ 1. Sorting
+  1. Category page
+  1. Thread view page
+ 1. Replying to a post
+ 1. Helpfulness
+ 1. Liking / Disliking
+ 1. Search
+  1. Forum
+  1. User
+ 1. Starting a new thread
+ 1. Resetting password
+ 

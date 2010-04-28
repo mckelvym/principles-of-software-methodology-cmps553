@@ -1,0 +1,188 @@
+= Login Process =
+
+What, if anything, did you like about this?
+
+
+What, if anything, did you dislike about this?
+
+
+= Password recovery process =
+
+In general, was the process easy?
+
+
+What, if anything, did you like about this?
+
+
+What, if anything, did you dislike about this?
+
+
+= Registration Process =
+
+Regarding questions required for registration, were there:
+ * Too many
+ * Too few
+ * Enough
+ * No opinion
+
+
+Registration was:
+ * Complicated
+ * Simple
+ * Just right ;)
+ * No opinion
+
+
+Is there anything that you liked about the process that you'd like to add?
+
+
+Is there anything that you disliked about the process that you'd like to add?
+
+
+= Home Page =
+
+Did you feel that there was enough information on the home page?
+
+
+Is there something you felt was missing on the home page?
+
+
+Is there something you felt should not be on the home page?
+
+
+What should we change first about the home page to make it better?
+
+
+= Search =
+
+Did the search utility meet your expectations? Why or why not?
+
+
+Do you think the search utility is adequate? Why or why not?
+
+
+== Searching for users ==
+
+Should we add options when searching for users? 
+ * Please list them.
+
+
+Did the search results show you enough information?
+
+
+What else would you like to see in the search results?
+
+
+Would you like anything removed from the search results?
+
+
+== Searching the forum ==
+
+Were there enough search options?
+
+
+What search options should be removed?
+
+
+What search options should be added?
+
+
+Did the search results show you enough information?
+
+
+What else would you like to see in the search results?
+
+
+Would you like anything removed from the search results?
+
+
+= Forum =
+
+Did you like the breadcrumbs at the top of the forum? 
+
+
+Do you think we should have done the breadcrumbs differently (please elaborate)?
+
+
+== Category Listing of Threads ==
+
+Were there any sort options that should be removed?
+
+
+Were there any sort options that should be added?
+
+
+Were there too '''many''' statistics shown about each thread? 
+ * What should be removed?
+
+
+Were there too '''few''' statistics shown about each thread?
+ * What should be added? 
+
+
+What would you like to see changed about the thread display in the category listing?
+
+
+== Viewing a Thread ==
+
+Were there any sort options that should be removed?
+
+
+Were there any sort options that should be added?
+
+
+Did you feel there were too many, too few, or just enough statistics shown about a thread?
+
+
+What statistics would you like to add?
+
+
+What statistics would you like to remove?
+
+
+== Starting a Thread ==
+
+Was the form adequate? Why or why not?
+
+
+What do you think should be added to the form to start a thread?
+
+
+What would you change about the process of creating a new thread?
+
+
+== Replying to Threads & Comments ==
+
+Was the process simple?
+
+
+Was the process intuitive?
+
+
+Is there anything you liked about this process?
+
+
+Is there anything you disliked about this process?
+
+
+Was there anything that confused you?
+
+
+= Misc =
+ 
+Did you expect to see user profiles?
+
+
+What information would you like to see in a user profile?
+
+
+Are there statistics about users you'd like to see added?
+
+
+Please note the areas that we should focus on in the short term to improve our site.
+
+
+What other features should we add long term?
+
+
+What would you like changed about the site layout? (General look and feel, Menu and button layout, etc)
