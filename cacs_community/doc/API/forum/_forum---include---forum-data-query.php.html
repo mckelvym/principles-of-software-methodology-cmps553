@@ -1,0 +1,1015 @@
+<html>
+<head>
+<title>Docs for page forum-data-query.php</title>
+<link rel="stylesheet" type="text/css" href="../media/style.css">
+</head>
+<body>
+
+<table border="0" cellspacing="0" cellpadding="0" height="48" width="100%">
+  <tr>
+    <td class="header_top">forum</td>
+  </tr>
+  <tr><td class="header_line"><img src="../media/empty.png" width="1" height="1" border="0" alt=""  /></td></tr>
+  <tr>
+    <td class="header_menu">
+        
+                                                                            
+                                                                                          		  [ <a href="../classtrees_forum.html" class="menu">class tree: forum</a> ]
+		  [ <a href="../elementindex_forum.html" class="menu">index: forum</a> ]
+		  	    [ <a href="../elementindex.html" class="menu">all elements</a> ]
+    </td>
+  </tr>
+  <tr><td class="header_line"><img src="../media/empty.png" width="1" height="1" border="0" alt=""  /></td></tr>
+</table>
+
+<table width="100%" border="0" cellpadding="0" cellspacing="0">
+  <tr valign="top">
+    <td width="200" class="menu">
+	<div id="ric">
+					<p><a href="../ric_README.html">README</a></p>
+			</div>
+	<div id="todolist">
+			<p><a href="../todolist.html">Todo List</a></p>
+	</div>
+      <b>Packages:</b><br />
+              <a href="../li_core.html">core</a><br />
+              <a href="../li_development.html">development</a><br />
+              <a href="../li_forum.html">forum</a><br />
+              <a href="../li_registration.html">registration</a><br />
+              <a href="../li_testing.html">testing</a><br />
+              <a href="../li_user.html">user</a><br />
+            <br /><br />
+                        <b>Files:</b><br />
+      	  <div class="package">
+			<a href="../forum/_forum---include---forum-common.php.html">		forum-common.php
+		</a><br>
+			<a href="../forum/_forum---include---forum-constants.php.html">		forum-constants.php
+		</a><br>
+			<a href="../forum/_forum---include---forum-data-query.php.html">		forum-data-query.php
+		</a><br>
+			<a href="../forum/_forum---include---html---forum.php.html">		forum.php
+		</a><br>
+			<a href="../forum/_forum---forum.php.html">		forum.php
+		</a><br>
+			<a href="../forum/_forum---search.php.html">		search.php
+		</a><br>
+			<a href="../forum/_forum---include---html---thread-reply.php.html">		thread-reply.php
+		</a><br>
+			<a href="../forum/_forum---thread-reply.php.html">		thread-reply.php
+		</a><br>
+			<a href="../forum/_forum---include---html---thread-start.php.html">		thread-start.php
+		</a><br>
+			<a href="../forum/_forum---thread-start.php.html">		thread-start.php
+		</a><br>
+			<a href="../forum/_forum---thread-view.php.html">		thread-view.php
+		</a><br>
+			<a href="../forum/_forum---include---html---thread-view.php.html">		thread-view.php
+		</a><br>
+	  </div><br />
+      
+      
+            <b>Classes:</b><br />
+        <div class="package">
+		    		<a href="../forum/ListingType.html">ListingType</a><br />
+	  </div>
+                </td>
+    <td>
+      <table cellpadding="10" cellspacing="0" width="100%" border="0"><tr><td valign="top">
+
+<h1>Procedural File: forum-data-query.php</h1>
+Source Location: /forum/include/forum-data-query.php<br /><br />
+
+<br>
+<br>
+
+<div class="contents">
+<h2>Classes:</h2>
+<dt><a href="../forum/ListingType.html">ListingType</a></dt>
+	<dd>&quot;Enum&quot; type for listing type (usually for categories).</dd>
+</div><br /><br />
+
+<h2>Page Details:</h2>
+Common database query functions for the forum module.<br /><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>author:</b>&nbsp;&nbsp;</td><td>Mark McKelvy</td>
+  </tr>
+  <tr>
+    <td><b>date:</b>&nbsp;&nbsp;</td><td>Mar 10, 2010</td>
+  </tr>
+  <tr>
+    <td><b>filesource:</b>&nbsp;&nbsp;</td><td><a href="../__filesource/fsource_forum__forumincludeforum-data-query.php.html">Source Code for this file</a></td>
+  </tr>
+</table>
+</div>
+<br /><br />
+<br /><br />
+<br /><br />
+  <hr />
+	<a name="defineSEARCH_ALL"></a>
+	<h3>SEARCH_ALL <span class="smalllinenumber">[line <a href="../__filesource/fsource_forum__forumincludeforum-data-query.php.html#a64">64</a>]</span></h3>
+	<div class="tags">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>SEARCH_ALL = SEARCH_TITLES|SEARCH_TAGS|SEARCH_BODY</code>
+    </td></tr></table>
+    </td></tr></table>
+
+        <br />
+		</div>
+	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+  <hr />
+	<a name="defineSEARCH_BODY"></a>
+	<h3>SEARCH_BODY <span class="smalllinenumber">[line <a href="../__filesource/fsource_forum__forumincludeforum-data-query.php.html#a63">63</a>]</span></h3>
+	<div class="tags">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>SEARCH_BODY = SEARCH_TITLES&lt;&lt;3</code>
+    </td></tr></table>
+    </td></tr></table>
+
+        <br />
+		</div>
+	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+  <hr />
+	<a name="defineSEARCH_TAGS"></a>
+	<h3>SEARCH_TAGS <span class="smalllinenumber">[line <a href="../__filesource/fsource_forum__forumincludeforum-data-query.php.html#a62">62</a>]</span></h3>
+	<div class="tags">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>SEARCH_TAGS = SEARCH_TITLES&lt;&lt;2</code>
+    </td></tr></table>
+    </td></tr></table>
+
+        <br />
+		</div>
+	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+  <hr />
+	<a name="defineSEARCH_TITLES"></a>
+	<h3>SEARCH_TITLES <span class="smalllinenumber">[line <a href="../__filesource/fsource_forum__forumincludeforum-data-query.php.html#a61">61</a>]</span></h3>
+	<div class="tags">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>SEARCH_TITLES = 1</code>
+    </td></tr></table>
+    </td></tr></table>
+
+    Search parameters that should be bitwise ORed<br /><br />    <br />
+		</div>
+	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+<br />
+  <hr />
+	<a name="functionaddPost"></a>
+	<h3>addPost <span class="smalllinenumber">[line <a href="../__filesource/fsource_forum__forumincludeforum-data-query.php.html#a1118">1118</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>boolean addPost(
+<a href="../core/dbinfo.html">dbinfo</a> $db, array $post_data, [ $autoSubscribe = true], boolean $autosubscribe)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		<br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>True if successful, false if unsuccessful.</td>
+  </tr>
+  <tr>
+    <td><b>author:</b>&nbsp;&nbsp;</td><td>Kyle Nunez  Add appropriate information to database for adding a post in forum</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>The database abstraction object</td>
+      </tr>
+		      <tr>
+        <td class="type">array&nbsp;&nbsp;</td>
+        <td><b>$post_data</b>&nbsp;&nbsp;</td>
+        <td>An array containing at least the following keys:      (          'AuthorID',         -- the person who made the post        'RootContentID',    -- the id of the thread (the question)        'ParentContentID',    -- the id of the contents parent.  Same as root_id if it is a direct response.                            -- if it is a comment about a comment then the parent should be the comment's id.        'Title',            -- title of the comment        'Body' =&gt; $body,    -- the body of the post as a string        'IsPublished' (0 or 1)      )</td>
+      </tr>
+		      <tr>
+        <td class="type">boolean&nbsp;&nbsp;</td>
+        <td><b>$autosubscribe</b>&nbsp;&nbsp;</td>
+        <td>where the author will be automatically subscribed to the content</td>
+      </tr>
+		      <tr>
+        <td class="type">&nbsp;&nbsp;</td>
+        <td><b>$autoSubscribe</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functionforumAddThread"></a>
+	<h3>forumAddThread <span class="smalllinenumber">[line <a href="../__filesource/fsource_forum__forumincludeforum-data-query.php.html#a822">822</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>int forumAddThread(
+<a href="../core/dbinfo.html">dbinfo</a> $db, array $post_data)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Post a new question / start a new thread in the forum.<br /><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>ID of inserted content or 0 if unsuccessful.</td>
+  </tr>
+  <tr>
+    <td><b>author:</b>&nbsp;&nbsp;</td><td>Mark McKelvy</td>
+  </tr>
+  <tr>
+    <td><b>date:</b>&nbsp;&nbsp;</td><td>Mar 11, 2010</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>The database abstraction object</td>
+      </tr>
+		      <tr>
+        <td class="type">array&nbsp;&nbsp;</td>
+        <td><b>$post_data</b>&nbsp;&nbsp;</td>
+        <td>An array containing at least the following keys:      (          'CategoryID',          'AuthorID',          'Title',          'Tags',          'Body',          'IsPublished' (0 or 1)      )</td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functionforumContentSearch"></a>
+	<h3>forumContentSearch <span class="smalllinenumber">[line <a href="../__filesource/fsource_forum__forumincludeforum-data-query.php.html#a369">369</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>array forumContentSearch(
+<a href="../core/dbinfo.html">dbinfo</a> $db, string $search, [bits $search_parameters = SEARCH_ALL])</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Used to search the content of the database related to the forum and return a listing of the  results.<br /><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>An integer indexed array containing any matches for the search query, where each      value of the array is an array containing:  'ContentID'  'Title'  'IsPublished'        -- 1 or 0  'RootID'  'RootTitle'  'AuthorID'  'AuthorFirst'  'AuthorLast',  'CreateDate'  Note: 'RootID' &amp; 'RootTitle' will be the same as 'ContentID' and 'Title' if matched content   is a question.</td>
+  </tr>
+  <tr>
+    <td><b>author:</b>&nbsp;&nbsp;</td><td>Mark McKelvy</td>
+  </tr>
+  <tr>
+    <td><b>date:</b>&nbsp;&nbsp;</td><td>Mar 11, 2010</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>The database abstraction object</td>
+      </tr>
+		      <tr>
+        <td class="type">string&nbsp;&nbsp;</td>
+        <td><b>$search</b>&nbsp;&nbsp;</td>
+        <td>The string to search for.</td>
+      </tr>
+		      <tr>
+        <td class="type">bits&nbsp;&nbsp;</td>
+        <td><b>$search_parameters</b>&nbsp;&nbsp;</td>
+        <td>Bitwise OR of search preferences. Defined at top of this file.</td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functionforumDeleteContent"></a>
+	<h3>forumDeleteContent <span class="smalllinenumber">[line <a href="../__filesource/fsource_forum__forumincludeforum-data-query.php.html#a319">319</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>int forumDeleteContent(
+<a href="../core/dbinfo.html">dbinfo</a> $db, int $content_id)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Mark the specified content as being deleted, and any children of the content if it is a question  type.<br /><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>The number of content items that were marked as deleted.</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>The database abstraction object</td>
+      </tr>
+		      <tr>
+        <td class="type">int&nbsp;&nbsp;</td>
+        <td><b>$content_id</b>&nbsp;&nbsp;</td>
+        <td>The content id to mark as deleted.</td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functionforumGetCategories"></a>
+	<h3>forumGetCategories <span class="smalllinenumber">[line <a href="../__filesource/fsource_forum__forumincludeforum-data-query.php.html#a475">475</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>array forumGetCategories(
+<a href="../core/dbinfo.html">dbinfo</a> $db, [int $parent_category_id = 0], [<a href="../forum/ListingType.html">ListingType</a> $type = ListingType::NORMAL], [<a href="../core/SortOrder.html">SortOrder</a> $order = SortOrder::ASC])</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Get a listing of forum categories from the database.<br /><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>An array that is integer indexed, whose values will be an array containing      (Name, Id). For example: array(array(&quot;No Category&quot;, -1)):  Array  (      [0] =&gt; Array          (              [0] =&gt; No Category             'Name'              [1] =&gt; -1             'CategoryID'          )  )</td>
+  </tr>
+  <tr>
+    <td><b>author:</b>&nbsp;&nbsp;</td><td>Mark McKelvy</td>
+  </tr>
+  <tr>
+    <td><b>date:</b>&nbsp;&nbsp;</td><td>Mar 11, 2010</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>The database abstraction object</td>
+      </tr>
+		      <tr>
+        <td class="type">int&nbsp;&nbsp;</td>
+        <td><b>$parent_category_id</b>&nbsp;&nbsp;</td>
+        <td>The parent category id should be specified if requesting sub      categories to a parent category. Use 0 if requesting top level categories.</td>
+      </tr>
+		      <tr>
+        <td class="type"><a href="../forum/ListingType.html">ListingType</a>&nbsp;&nbsp;</td>
+        <td><b>$type</b>&nbsp;&nbsp;</td>
+        <td>The type of listing to fetch from the database.</td>
+      </tr>
+		      <tr>
+        <td class="type"><a href="../core/SortOrder.html">SortOrder</a>&nbsp;&nbsp;</td>
+        <td><b>$order</b>&nbsp;&nbsp;</td>
+        <td>The sorting order of the fetch.</td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functionforumGetRecent"></a>
+	<h3>forumGetRecent <span class="smalllinenumber">[line <a href="../__filesource/fsource_forum__forumincludeforum-data-query.php.html#a170">170</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>array forumGetRecent(
+<a href="../core/dbinfo.html">dbinfo</a> $db)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		<br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>Data to be displayed on user's home page in the form of:  [0]:          array(&quot;Some title&quot;,              array('Title 1', 'Title 2', ...),              array('r1d1', 'r1d2', ...),             ...         )     ...</td>
+  </tr>
+  <tr>
+    <td><b>author:</b>&nbsp;&nbsp;</td><td>Mark McKelvy</td>
+  </tr>
+  <tr>
+    <td><b>date:</b>&nbsp;&nbsp;</td><td>Apr 5, 2010</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>Database abstraction format.</td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functionforumGetSearchOptions"></a>
+	<h3>forumGetSearchOptions <span class="smalllinenumber">[line <a href="../__filesource/fsource_forum__forumincludeforum-data-query.php.html#a129">129</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>array forumGetSearchOptions(
+)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Get the list of search options to display to the user.<br /><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>An array of search options, integer indexed, where each value is a search option      and an array containing at least the following keys:      'GetVar'    -- get variable to use      'Value'        -- the value to submit      'Display'    -- the text to display to the user      'Selected'    -- is this option selected?      'Param'        -- bitwise search parameter corresponding to this option (will be bitwise ORed)</td>
+  </tr>
+  <tr>
+    <td><b>author:</b>&nbsp;&nbsp;</td><td>Mark McKelvy</td>
+  </tr>
+  <tr>
+    <td><b>date:</b>&nbsp;&nbsp;</td><td>Apr 13, 2010</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functionforumGetThreadCount"></a>
+	<h3>forumGetThreadCount <span class="smalllinenumber">[line <a href="../__filesource/fsource_forum__forumincludeforum-data-query.php.html#a787">787</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>void forumGetThreadCount(
+<a href="../core/dbinfo.html">dbinfo</a> $db, [int $category_id = 0])</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		<br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>author:</b>&nbsp;&nbsp;</td><td>Kevin Suir</td>
+  </tr>
+  <tr>
+    <td><b>date:</b>&nbsp;&nbsp;</td><td>Apr 11, 2010</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>The database abstraction object</td>
+      </tr>
+		      <tr>
+        <td class="type">int&nbsp;&nbsp;</td>
+        <td><b>$category_id</b>&nbsp;&nbsp;</td>
+        <td>The parent category ID from which to count threads.  return int The number of threads within a category.</td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functionforumGetThreads"></a>
+	<h3>forumGetThreads <span class="smalllinenumber">[line <a href="../__filesource/fsource_forum__forumincludeforum-data-query.php.html#a637">637</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>array forumGetThreads(
+<a href="../core/dbinfo.html">dbinfo</a> $db, [int $category_id = 0], [<a href="../forum/ListingType.html">ListingType</a> $type = ListingType::NORMAL], [<a href="../core/SortOrder.html">SortOrder</a> $order = SortOrder::ASC], [int $limit = 25], [ $offset = 0])</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Get a listing of thread topics from the database for a given category.<br /><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>An array that is integer indexed, whose values will each be an array containing      'ContentID'      'Title'      'AuthorID'      'AuthorName'      'CreateDate'      'Helpfulness'      'Likes'      'Dislikes'      'Views'      'IsPublished'    -- 1 or 0</td>
+  </tr>
+  <tr>
+    <td><b>author:</b>&nbsp;&nbsp;</td><td>Mark McKelvy</td>
+  </tr>
+  <tr>
+    <td><b>date:</b>&nbsp;&nbsp;</td><td>Mar 11, 2010</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>The database abstraction object</td>
+      </tr>
+		      <tr>
+        <td class="type">int&nbsp;&nbsp;</td>
+        <td><b>$category_id</b>&nbsp;&nbsp;</td>
+        <td>The parent category ID from which to retrieve threads from.</td>
+      </tr>
+		      <tr>
+        <td class="type"><a href="../forum/ListingType.html">ListingType</a>&nbsp;&nbsp;</td>
+        <td><b>$type</b>&nbsp;&nbsp;</td>
+        <td>The type of listing to fetch from the database.</td>
+      </tr>
+		      <tr>
+        <td class="type"><a href="../core/SortOrder.html">SortOrder</a>&nbsp;&nbsp;</td>
+        <td><b>$order</b>&nbsp;&nbsp;</td>
+        <td>The sorting order of the fetch.</td>
+      </tr>
+		      <tr>
+        <td class="type">int&nbsp;&nbsp;</td>
+        <td><b>$limit</b>&nbsp;&nbsp;</td>
+        <td>Give an explicit limit to the number of entries returned.</td>
+      </tr>
+		      <tr>
+        <td class="type">&nbsp;&nbsp;</td>
+        <td><b>$offset</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functionforumModGetRecent"></a>
+	<h3>forumModGetRecent <span class="smalllinenumber">[line <a href="../__filesource/fsource_forum__forumincludeforum-data-query.php.html#a276">276</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>array forumModGetRecent(
+<a href="../core/dbinfo.html">dbinfo</a> $db)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		<br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>Data to be displayed on user's home page (who are moderators) in the form of:  [0]:          array(&quot;Some title&quot;,              array('Title 1', 'Title 2', ...),              array('r1d1', 'r1d2', ...),             ...         )     ...</td>
+  </tr>
+  <tr>
+    <td><b>author:</b>&nbsp;&nbsp;</td><td>Mark McKelvy</td>
+  </tr>
+  <tr>
+    <td><b>date:</b>&nbsp;&nbsp;</td><td>Apr 5, 2010</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>Database abstraction format.</td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functionforumSearch"></a>
+	<h3>forumSearch <span class="smalllinenumber">[line <a href="../__filesource/fsource_forum__forumincludeforum-data-query.php.html#a79">79</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>array forumSearch(
+<a href="../core/dbinfo.html">dbinfo</a> $db, string $search, [bits $search_parameters = SEARCH_ALL])</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Search for content in the database, used for search box.<br /><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>An array that is integer indexed and for each value is an array containing at least      the following keys:      'Title'      'Author'      'Created on'</td>
+  </tr>
+  <tr>
+    <td><b>author:</b>&nbsp;&nbsp;</td><td>Mark McKelvy</td>
+  </tr>
+  <tr>
+    <td><b>date:</b>&nbsp;&nbsp;</td><td>Apr 13, 2010</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>Database abstraction object</td>
+      </tr>
+		      <tr>
+        <td class="type">string&nbsp;&nbsp;</td>
+        <td><b>$search</b>&nbsp;&nbsp;</td>
+        <td>The string to search for.</td>
+      </tr>
+		      <tr>
+        <td class="type">bits&nbsp;&nbsp;</td>
+        <td><b>$search_parameters</b>&nbsp;&nbsp;</td>
+        <td>Bitwise OR of search preferences. Defined at top of this file.</td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functiongetContentChildren"></a>
+	<h3>getContentChildren <span class="smalllinenumber">[line <a href="../__filesource/fsource_forum__forumincludeforum-data-query.php.html#a929">929</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>2D getContentChildren(
+<a href="../core/dbinfo.html">dbinfo</a> $db,  $p_parent_content_id, [<a href="../forum/ListingType.html">ListingType</a> $p_order_by = ListingType::NORMAL], [SortType $p_order = SortOrder::ASC])</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		<br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>array   list of rows of every child of given content_id        //returns 0 if orderby is is out of range</td>
+  </tr>
+  <tr>
+    <td><b>author:</b>&nbsp;&nbsp;</td><td>Kyle Nunez  Get all children content information of a given parent content id</td>
+  </tr>
+  <tr>
+    <td><b>deprecated:</b>&nbsp;&nbsp;</td><td>3/27/2010 just use getPosts</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+		      <tr>
+        <td class="type"><a href="../forum/ListingType.html">ListingType</a>&nbsp;&nbsp;</td>
+        <td><b>$p_order_by</b>&nbsp;&nbsp;</td>
+        <td>how the forum will be ordered (can only be normal or helpful)</td>
+      </tr>
+		      <tr>
+        <td class="type">SortType&nbsp;&nbsp;</td>
+        <td><b>$p_order</b>&nbsp;&nbsp;</td>
+        <td>whether the data will be sorted ascending or descending</td>
+      </tr>
+		      <tr>
+        <td class="type">&nbsp;&nbsp;</td>
+        <td><b>$p_parent_content_id</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functiongetPosts"></a>
+	<h3>getPosts <span class="smalllinenumber">[line <a href="../__filesource/fsource_forum__forumincludeforum-data-query.php.html#a999">999</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>void getPosts(
+ $db,  $p_parent_id, [ $p_order_by = ListingType::NORMAL], [ $p_order = SortOrder::ASC])</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		//if show_email is false, then email will be an empty string already<br /><br /><p>// if nest_level is 0, then it is a comment, if it is 1 then it is a subcomment</p><br />    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type">&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+		      <tr>
+        <td class="type">&nbsp;&nbsp;</td>
+        <td><b>$p_parent_id</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+		      <tr>
+        <td class="type">&nbsp;&nbsp;</td>
+        <td><b>$p_order_by</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+		      <tr>
+        <td class="type">&nbsp;&nbsp;</td>
+        <td><b>$p_order</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functiongetThread"></a>
+	<h3>getThread <span class="smalllinenumber">[line <a href="../__filesource/fsource_forum__forumincludeforum-data-query.php.html#a1189">1189</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>associative getThread(
+<a href="../core/dbinfo.html">dbinfo</a> $db, int $p_thread_id)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		<br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>array:  user_id,firstname, lastname, email, authority, user.helpfulness as user_helpfulness, num_posts, content.id as id  , parent_id, content.helpfulness as content_helpfulness, create_date, body, for_org,tags,title</td>
+  </tr>
+  <tr>
+    <td><b>author:</b>&nbsp;&nbsp;</td><td>Kyle Nunez     Get information about a thread (title, question, etc)</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+		      <tr>
+        <td class="type">int&nbsp;&nbsp;</td>
+        <td><b>$p_thread_id</b>&nbsp;&nbsp;</td>
+        <td>is the id of the thread (question) being queried</td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functiongetThreadCategory"></a>
+	<h3>getThreadCategory <span class="smalllinenumber">[line <a href="../__filesource/fsource_forum__forumincludeforum-data-query.php.html#a1214">1214</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>array getThreadCategory(
+<a href="../core/dbinfo.html">dbinfo</a> $db, int $p_id)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Get the categories a thread is in.<br /><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>An array of all categories the thread is in, sorted by parent</td>
+  </tr>
+  <tr>
+    <td><b>author:</b>&nbsp;&nbsp;</td><td>Charles LeDoux</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>The database link</td>
+      </tr>
+		      <tr>
+        <td class="type">int&nbsp;&nbsp;</td>
+        <td><b>$p_id</b>&nbsp;&nbsp;</td>
+        <td>Id of the thread.</td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functiongetUsersForumSubscriptions"></a>
+	<h3>getUsersForumSubscriptions <span class="smalllinenumber">[line <a href="../__filesource/fsource_forum__forumincludeforum-data-query.php.html#a293">293</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>array getUsersForumSubscriptions(
+<a href="../core/dbinfo.html">dbinfo</a> $db, int $user_id)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Get the list of content ids that a user is subscribed to in the forum.<br /><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>An array that is integer indexed containing for each value an array with at least      the following keys:      'ContentID'        -- id of the content subscribed to      'Title'            -- title of the content subscribed to</td>
+  </tr>
+  <tr>
+    <td><b>author:</b>&nbsp;&nbsp;</td><td>Mark McKelvy</td>
+  </tr>
+  <tr>
+    <td><b>date:</b>&nbsp;&nbsp;</td><td>Apr 5, 2010</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>database abstraction object</td>
+      </tr>
+		      <tr>
+        <td class="type">int&nbsp;&nbsp;</td>
+        <td><b>$user_id</b>&nbsp;&nbsp;</td>
+        <td>The id of the user to retrieve subscriptions for.</td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functionisClosed"></a>
+	<h3>isClosed <span class="smalllinenumber">[line <a href="../__filesource/fsource_forum__forumincludeforum-data-query.php.html#a1232">1232</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>True isClosed(
+<a href="../core/dbinfo.html">dbinfo</a> $db, int $thread_content_id)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Check if a thread has been closed.  If so, more replies are allowed.<br /><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>if the thread has been closed.</td>
+  </tr>
+  <tr>
+    <td><b>author:</b>&nbsp;&nbsp;</td><td>Mark McKelvy</td>
+  </tr>
+  <tr>
+    <td><b>date:</b>&nbsp;&nbsp;</td><td>Mar. 27, 2010</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>The database link</td>
+      </tr>
+		      <tr>
+        <td class="type">int&nbsp;&nbsp;</td>
+        <td><b>$thread_content_id</b>&nbsp;&nbsp;</td>
+        <td>The id of the thread checking</td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functionsetClosed"></a>
+	<h3>setClosed <span class="smalllinenumber">[line <a href="../__filesource/fsource_forum__forumincludeforum-data-query.php.html#a1250">1250</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>boolean setClosed(
+<a href="../core/dbinfo.html">dbinfo</a> $db, int $thread_content_id, boolean $is_closed)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Set a specific content node to be published.<br /><br /><p>All children of the content node are set as well.</p><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>True if successful, false otherwise.</td>
+  </tr>
+  <tr>
+    <td><b>author:</b>&nbsp;&nbsp;</td><td>Mark McKelvy</td>
+  </tr>
+  <tr>
+    <td><b>date:</b>&nbsp;&nbsp;</td><td>Mar. 27, 2010</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>The database link</td>
+      </tr>
+		      <tr>
+        <td class="type">int&nbsp;&nbsp;</td>
+        <td><b>$thread_content_id</b>&nbsp;&nbsp;</td>
+        <td>The id of the thread editing</td>
+      </tr>
+		      <tr>
+        <td class="type">boolean&nbsp;&nbsp;</td>
+        <td><b>$is_closed</b>&nbsp;&nbsp;</td>
+        <td>Flag whether the content should be closed or not.</td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functionsetForumContentPublished"></a>
+	<h3>setForumContentPublished <span class="smalllinenumber">[line <a href="../__filesource/fsource_forum__forumincludeforum-data-query.php.html#a1295">1295</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>boolean setForumContentPublished(
+<a href="../core/dbinfo.html">dbinfo</a> $db, int $content_id, boolean $is_published)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Set &quot;published&quot; field of a content thread and all posts under that thread<br /><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td><p>True if successful, false otherwise.</p><p>//this is tested in ForumCloseThreadTest</p></td>
+  </tr>
+  <tr>
+    <td><b>author:</b>&nbsp;&nbsp;</td><td>Kyle Nunez</td>
+  </tr>
+  <tr>
+    <td><b>date:</b>&nbsp;&nbsp;</td><td>Mar. 30, 2010</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>The database link</td>
+      </tr>
+		      <tr>
+        <td class="type">int&nbsp;&nbsp;</td>
+        <td><b>$content_id</b>&nbsp;&nbsp;</td>
+        <td>The id of the thread editing</td>
+      </tr>
+		      <tr>
+        <td class="type">boolean&nbsp;&nbsp;</td>
+        <td><b>$is_published</b>&nbsp;&nbsp;</td>
+        <td>Flag whether the content should be set as published or not published</td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+
+        <div class="credit">
+		    <hr />
+		    Documentation generated on Wed, 05 May 2010 12:36:34 -0500 by <a href="http://www.phpdoc.org">phpDocumentor 1.4.3</a>
+	      </div>
+      </td></tr></table>
+    </td>
+  </tr>
+</table>
+
+</body>
+</html>

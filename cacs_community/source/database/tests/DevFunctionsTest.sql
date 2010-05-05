@@ -1,0 +1,1 @@
+INSERT INTO authored VALUES (1,2);

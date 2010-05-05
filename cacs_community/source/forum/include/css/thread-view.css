@@ -1,0 +1,129 @@
+/**
+ * CSS file for thread view page.
+ * @author Charles LeDoux
+ */
+
+ ul, ul li {
+    list-style:none;
+    text-decoration:none;
+    padding-left:0px;
+    padding-right:10px;
+    padding-top:0px;
+    padding-bottom:0px;
+    margin-top: 0px;
+}
+ul.breadcrumbs li {
+	display: inline;
+	padding-right: 2px;
+	font-size: 12px;
+}
+ div.thread {
+    position:relative;
+    display:block;
+    padding-left:0px;
+    padding-right:0px;
+    padding-top:0px;
+    padding-bottom:0px;
+    margin:0;
+    border:1px solid black;
+    width:90%;
+}
+
+div.thread ul, div.thread li{
+    list-style:none;
+    text-decoration:none;
+    display:inline;
+    padding-left:0px;
+    padding-right:0px;
+    padding-top:0px;
+    padding-bottom:0px;
+}
+
+div.user-info{
+    position:relative;
+    display:inline-block;
+    vertical-align:top;
+    padding:1%;
+    margin:0px;
+    font-size:0.9em;
+    height:100%;
+}
+
+div.user-info ul, div.user-info li{
+    display:list-item;
+    margin:0px;
+    padding:0px;
+}
+
+div.body{
+    position:relative;
+    display:inline-block;
+    padding:1%;
+/*    border-left:1px black solid; */
+    height:100%;
+
+}
+
+div #title{
+    padding:0;
+    margin:0;
+}
+
+div #body{
+    padding:0;
+    margin:0;
+}
+
+div.post-info{
+    position:relative;
+    clear:both;
+    font-size:.7em;
+    background-color:silver;
+    width:100%;
+}
+
+div.clear{
+    clear: both;
+    line-height: 0;
+    height: 0;
+}
+
+div.user-area{
+    display:block;
+    text-align:right;
+    position:relative;
+    font-size:1em;
+    padding-right:5px;
+}
+div.admin-area{
+    position:relative;
+    text-align:right;
+    font-size:1em;
+    padding-right:5px;
+}
+
+div.admin-area li{
+    padding:5px;
+}
+div.user-area li{
+    padding:5px;
+}
+
+div.left-float {
+    display:inline;
+    position:relative;
+    float:left;
+}
+
+div.sort-form {
+    margin-top:10px;
+    margin-bottom:10px;
+}
+
+.right-float {
+    float:right;
+}
+
+#indent{
+    margin-left:10%;
+}

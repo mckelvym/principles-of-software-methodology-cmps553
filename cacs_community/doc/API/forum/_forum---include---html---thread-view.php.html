@@ -1,0 +1,139 @@
+<html>
+<head>
+<title>Docs for page thread-view.php</title>
+<link rel="stylesheet" type="text/css" href="../media/style.css">
+</head>
+<body>
+
+<table border="0" cellspacing="0" cellpadding="0" height="48" width="100%">
+  <tr>
+    <td class="header_top">forum</td>
+  </tr>
+  <tr><td class="header_line"><img src="../media/empty.png" width="1" height="1" border="0" alt=""  /></td></tr>
+  <tr>
+    <td class="header_menu">
+        
+                                                                            
+                                                                                          		  [ <a href="../classtrees_forum.html" class="menu">class tree: forum</a> ]
+		  [ <a href="../elementindex_forum.html" class="menu">index: forum</a> ]
+		  	    [ <a href="../elementindex.html" class="menu">all elements</a> ]
+    </td>
+  </tr>
+  <tr><td class="header_line"><img src="../media/empty.png" width="1" height="1" border="0" alt=""  /></td></tr>
+</table>
+
+<table width="100%" border="0" cellpadding="0" cellspacing="0">
+  <tr valign="top">
+    <td width="200" class="menu">
+	<div id="ric">
+					<p><a href="../ric_README.html">README</a></p>
+			</div>
+	<div id="todolist">
+			<p><a href="../todolist.html">Todo List</a></p>
+	</div>
+      <b>Packages:</b><br />
+              <a href="../li_core.html">core</a><br />
+              <a href="../li_development.html">development</a><br />
+              <a href="../li_forum.html">forum</a><br />
+              <a href="../li_registration.html">registration</a><br />
+              <a href="../li_testing.html">testing</a><br />
+              <a href="../li_user.html">user</a><br />
+            <br /><br />
+                        <b>Files:</b><br />
+      	  <div class="package">
+			<a href="../forum/_forum---include---forum-common.php.html">		forum-common.php
+		</a><br>
+			<a href="../forum/_forum---include---forum-constants.php.html">		forum-constants.php
+		</a><br>
+			<a href="../forum/_forum---include---forum-data-query.php.html">		forum-data-query.php
+		</a><br>
+			<a href="../forum/_forum---include---html---forum.php.html">		forum.php
+		</a><br>
+			<a href="../forum/_forum---forum.php.html">		forum.php
+		</a><br>
+			<a href="../forum/_forum---search.php.html">		search.php
+		</a><br>
+			<a href="../forum/_forum---include---html---thread-reply.php.html">		thread-reply.php
+		</a><br>
+			<a href="../forum/_forum---thread-reply.php.html">		thread-reply.php
+		</a><br>
+			<a href="../forum/_forum---include---html---thread-start.php.html">		thread-start.php
+		</a><br>
+			<a href="../forum/_forum---thread-start.php.html">		thread-start.php
+		</a><br>
+			<a href="../forum/_forum---thread-view.php.html">		thread-view.php
+		</a><br>
+			<a href="../forum/_forum---include---html---thread-view.php.html">		thread-view.php
+		</a><br>
+	  </div><br />
+      
+      
+            <b>Classes:</b><br />
+        <div class="package">
+		    		<a href="../forum/ListingType.html">ListingType</a><br />
+	  </div>
+                </td>
+    <td>
+      <table cellpadding="10" cellspacing="0" width="100%" border="0"><tr><td valign="top">
+
+<h1>Procedural File: thread-view.php</h1>
+Source Location: /forum/include/html/thread-view.php<br /><br />
+
+<br>
+<br>
+
+
+<h2>Page Details:</h2>
+Html for viewing a thread in the forum<br /><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>author:</b>&nbsp;&nbsp;</td><td>Charles LeDoux</td>
+  </tr>
+  <tr>
+    <td><b>todo:</b>&nbsp;&nbsp;</td><td>Test if displaying user's name as a link is working once the user id is  being returned</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>$users Array of the users who posted in the order they posted.           Must have keys &quot;First Name&quot; and &quot;Last Name&quot;</td>
+  </tr>
+  <tr>
+    <td><b>allows:</b>&nbsp;&nbsp;</td><td>$posts Array of the posts after the parent</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>$root_id The id of the thread current viewing.  Used when replying  to a thread.</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>$db The database object</td>
+  </tr>
+  <tr>
+    <td><b>date:</b>&nbsp;&nbsp;</td><td>Mar 14, 2010</td>
+  </tr>
+  <tr>
+    <td><b>filesource:</b>&nbsp;&nbsp;</td><td><a href="../__filesource/fsource_forum__forumincludehtmlthread-view.php.html">Source Code for this file</a></td>
+  </tr>
+</table>
+</div>
+<br /><br />
+<h4>Includes:</h4>
+<div class="tags">
+include_once(HEADER_PATH) [line <a href="../__filesource/fsource_forum__forumincludehtmlthread-view.php.html#a23">23</a>]<br />
+Site's header<br /><br />include_once(<a href="../core/_forum---include---thread-view-inc.php.html">thread-view-inc.php</a>) [line <a href="../__filesource/fsource_forum__forumincludehtmlthread-view.php.html#a27">27</a>]<br />
+Include some script specific functions<br /><br />include_once("include/html/thread-reply.php") [line <a href="../__filesource/fsource_forum__forumincludehtmlthread-view.php.html#a204">204</a>]<br />
+include_once(FOOTER_PATH) [line <a href="../__filesource/fsource_forum__forumincludehtmlthread-view.php.html#a212">212</a>]<br />
+Site's footer<br /><br /></div>
+<br /><br />
+<br /><br />
+<br />
+
+        <div class="credit">
+		    <hr />
+		    Documentation generated on Wed, 05 May 2010 12:36:50 -0500 by <a href="http://www.phpdoc.org">phpDocumentor 1.4.3</a>
+	      </div>
+      </td></tr></table>
+    </td>
+  </tr>
+</table>
+
+</body>
+</html>

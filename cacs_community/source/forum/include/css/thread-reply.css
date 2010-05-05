@@ -1,0 +1,50 @@
+/**
+ * CSS file for replying to a thread page.
+ * @author Charles LeDoux
+*/
+
+div.form-container{
+    text-align:left;
+    width:100%
+}
+
+div.form-header{
+    position:relative;
+}
+
+div.form-title{
+    position:relative;
+    width:50%;
+    margin-right:auto;
+    margin-left:auto;
+}
+
+div.form-body{
+    position:relative;
+    width:50%;
+    margin-right:auto;
+    margin-left:auto;
+}
+
+div.form-organization{
+    position:relative;
+    width:50%;
+    margin-right:auto;
+    margin-left:auto;
+}
+
+div.form-submit{
+    position:relative;
+    width:50%;
+    margin-right:auto;
+    margin-left:auto;
+    text-align:right;
+}
+
+#input-title{
+    width:100%;
+}
+
+#input-body{
+    width:100%;
+}

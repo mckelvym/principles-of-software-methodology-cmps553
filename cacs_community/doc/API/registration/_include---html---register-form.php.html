@@ -1,0 +1,207 @@
+<html>
+<head>
+<title>Docs for page register-form.php</title>
+<link rel="stylesheet" type="text/css" href="../media/style.css">
+</head>
+<body>
+
+<table border="0" cellspacing="0" cellpadding="0" height="48" width="100%">
+  <tr>
+    <td class="header_top">registration</td>
+  </tr>
+  <tr><td class="header_line"><img src="../media/empty.png" width="1" height="1" border="0" alt=""  /></td></tr>
+  <tr>
+    <td class="header_menu">
+        
+                                                                                                
+                                                                      		  [ <a href="../classtrees_registration.html" class="menu">class tree: registration</a> ]
+		  [ <a href="../elementindex_registration.html" class="menu">index: registration</a> ]
+		  	    [ <a href="../elementindex.html" class="menu">all elements</a> ]
+    </td>
+  </tr>
+  <tr><td class="header_line"><img src="../media/empty.png" width="1" height="1" border="0" alt=""  /></td></tr>
+</table>
+
+<table width="100%" border="0" cellpadding="0" cellspacing="0">
+  <tr valign="top">
+    <td width="200" class="menu">
+	<div id="ric">
+					<p><a href="../ric_README.html">README</a></p>
+			</div>
+	<div id="todolist">
+			<p><a href="../todolist.html">Todo List</a></p>
+	</div>
+      <b>Packages:</b><br />
+              <a href="../li_core.html">core</a><br />
+              <a href="../li_development.html">development</a><br />
+              <a href="../li_forum.html">forum</a><br />
+              <a href="../li_registration.html">registration</a><br />
+              <a href="../li_testing.html">testing</a><br />
+              <a href="../li_user.html">user</a><br />
+            <br /><br />
+                        <b>Files:</b><br />
+      	  <div class="package">
+			<a href="../registration/_include---html---register-confirm-form.php.html">		register-confirm-form.php
+		</a><br>
+			<a href="../registration/_include---html---register-form.php.html">		register-form.php
+		</a><br>
+			<a href="../registration/_include---html---register-status.php.html">		register-status.php
+		</a><br>
+			<a href="../registration/_register.php.html">		register.php
+		</a><br>
+	  </div><br />
+      
+      
+                </td>
+    <td>
+      <table cellpadding="10" cellspacing="0" width="100%" border="0"><tr><td valign="top">
+
+<h1>Procedural File: register-form.php</h1>
+Source Location: /include/html/register-form.php<br /><br />
+
+<br>
+<br>
+
+
+<h2>Page Details:</h2>
+This page is for allowing new users to register to the website. It displays an account registration  	form to the user.<br /><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>will submit form information via POST with the following names: <ul><li>email</li><li>password</li><li>password2</li><li>firstname</li><li>lastname</li><li>type</li><li>alt_email</li><li>phone</li><li>show_email</li><li>notify</li></ul></td>
+  </tr>
+  <tr>
+    <td><b>author:</b>&nbsp;&nbsp;</td><td>Mark McKelvy</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>string $lastname If this variable is set, it will be the value of the &quot;lastname&quot; field of the form.</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>array $type_options This variable is expected to be set and contain an array of strings      for the type of user accounts that the user may choose. Currently &quot;Student&quot;, &quot;Faculty&quot;, or &quot;Other&quot;.</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>string $firstname If this variable is set, it will be the value of the &quot;firstname&quot; field of the form.</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>string $password1 If this variable is set, it will be the value of the &quot;password1&quot; field of the form.</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>array errors If errors were present when this page submitted a form, then this variable      is expected to contain strings describing the errors. This variable may be unset.</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>string $email If this variable is set, it will be the value of the &quot;email&quot; field of the form.</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>string $password2 If this variable is set, it will be the value of the &quot;password2&quot; field of the form.</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>string $type If this variable is set, it will be the default selected value of the      &quot;type&quot; dropdown menu of the form.</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>string $notify If this variable is set, it will be the default selected value of the      &quot;notify&quot; dropdown menu of the form.</td>
+  </tr>
+  <tr>
+    <td><b>date:</b>&nbsp;&nbsp;</td><td>Mar 4, 2010</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>array $notify_options This variable is expected to be set and contain an array of strings      for the different options with respect to email notification. Currently &quot;Yes&quot; or &quot;No&quot;</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>string $show_email If this variable is set, it will be the default selected value of the      &quot;show_email&quot; dropdown menu of the form.</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>string $phone If this variable is set, it will be the value of the &quot;phone&quot; field of the form.</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>array $show_email_options This variable is expected to be set and contain an array of strings      for the different options with respect to showing email address. Currently &quot;Yes&quot; or &quot;No&quot;</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>string $alt_email If this variable is set, it will be the value of the &quot;alt_email&quot; field of the form.</td>
+  </tr>
+  <tr>
+    <td><b>filesource:</b>&nbsp;&nbsp;</td><td><a href="../__filesource/fsource_registration__includehtmlregister-form.php.html">Source Code for this file</a></td>
+  </tr>
+</table>
+</div>
+<br /><br />
+<h4>Includes:</h4>
+<div class="tags">
+include_once(<a href="../core/_include---html---header.php.html">HTML_PATH.'header.php'</a>) [line <a href="../__filesource/fsource_registration__includehtmlregister-form.php.html#a42">42</a>]<br />
+This page is for allowing new users to register to the website. It displays an account registration  	form to the user.<br /><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>will submit form information via POST with the following names: <ul><li>email</li><li>password</li><li>password2</li><li>firstname</li><li>lastname</li><li>type</li><li>alt_email</li><li>phone</li><li>show_email</li><li>notify</li></ul></td>
+  </tr>
+  <tr>
+    <td><b>author:</b>&nbsp;&nbsp;</td><td>Mark McKelvy</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>string $lastname If this variable is set, it will be the value of the &quot;lastname&quot; field of the form.</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>array $type_options This variable is expected to be set and contain an array of strings      for the type of user accounts that the user may choose. Currently &quot;Student&quot;, &quot;Faculty&quot;, or &quot;Other&quot;.</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>string $firstname If this variable is set, it will be the value of the &quot;firstname&quot; field of the form.</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>string $password1 If this variable is set, it will be the value of the &quot;password1&quot; field of the form.</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>array errors If errors were present when this page submitted a form, then this variable      is expected to contain strings describing the errors. This variable may be unset.</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>string $email If this variable is set, it will be the value of the &quot;email&quot; field of the form.</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>string $password2 If this variable is set, it will be the value of the &quot;password2&quot; field of the form.</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>string $type If this variable is set, it will be the default selected value of the      &quot;type&quot; dropdown menu of the form.</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>string $notify If this variable is set, it will be the default selected value of the      &quot;notify&quot; dropdown menu of the form.</td>
+  </tr>
+  <tr>
+    <td><b>date:</b>&nbsp;&nbsp;</td><td>Mar 4, 2010</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>array $notify_options This variable is expected to be set and contain an array of strings      for the different options with respect to email notification. Currently &quot;Yes&quot; or &quot;No&quot;</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>string $show_email If this variable is set, it will be the default selected value of the      &quot;show_email&quot; dropdown menu of the form.</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>string $phone If this variable is set, it will be the value of the &quot;phone&quot; field of the form.</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>array $show_email_options This variable is expected to be set and contain an array of strings      for the different options with respect to showing email address. Currently &quot;Yes&quot; or &quot;No&quot;</td>
+  </tr>
+  <tr>
+    <td><b>require:</b>&nbsp;&nbsp;</td><td>string $alt_email If this variable is set, it will be the value of the &quot;alt_email&quot; field of the form.</td>
+  </tr>
+  <tr>
+    <td><b>filesource:</b>&nbsp;&nbsp;</td><td><a href="../__filesource/fsource_registration__includehtmlregister-form.php.html">Source Code for this file</a></td>
+  </tr>
+</table>
+</div>
+include_once(<a href="../core/_include---html---footer.php.html">HTML_PATH.'footer.php'</a>) [line <a href="../__filesource/fsource_registration__includehtmlregister-form.php.html#a169">169</a>]<br />
+</div>
+<br /><br />
+<br /><br />
+<br />
+
+        <div class="credit">
+		    <hr />
+		    Documentation generated on Wed, 05 May 2010 12:36:45 -0500 by <a href="http://www.phpdoc.org">phpDocumentor 1.4.3</a>
+	      </div>
+      </td></tr></table>
+    </td>
+  </tr>
+</table>
+
+</body>
+</html>

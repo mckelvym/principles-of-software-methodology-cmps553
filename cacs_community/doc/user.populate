@@ -1,0 +1,4 @@
+INSERT INTO "user" VALUES(1,'Mark','McKelvy','mark@example.com','9c6e1d77f5c51af9c3068b0f668e62fb4a17fe23','Approved','','e2929ec45','Student','None','jmm0468@louisiana.edu','','',0,0,1,1,NULL,'2010-02-28 00:35:02');
+INSERT INTO "user" VALUES(2,'Charles','LeDoux','charles.ledoux@example.com','9c6e1d77f5c51af9c3068b0f668e62fb4a17fe23','Approved','','e2929ec45','Other','SuperMod','','','',0,0,0,0,NULL,'2010-02-28 02:14:37');
+INSERT INTO "user" VALUES(3,'User','Name','user@gmail.com','0550fdbcbb57d2017ea59070838544fd17bec67e','Registered','','8121b5c9a','Student','None','jmm0468@louisiana.edu','337-412-4649','',0,0,1,0,'2010-03-02 01:31:38','2010-03-01 22:42:40');
+INSERT INTO "user" VALUES(4,'Moderator','Admin','admin@gmail.com','37a9831cf2ccf501a3946b39cb769ed9d9ed17b1','Registered','','f783222fd','Student','Moderator','jmm0468@louisiana.edu','337-412-4509','',0,0,1,1,'2010-03-02 01:30:54','2010-03-01 22:44:03');

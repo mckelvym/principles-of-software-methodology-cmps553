@@ -1,0 +1,618 @@
+<html>
+<head>
+<title>Docs For Class ForumGetThreadsTest</title>
+<link rel="stylesheet" type="text/css" href="../media/style.css">
+</head>
+<body>
+
+<table border="0" cellspacing="0" cellpadding="0" height="48" width="100%">
+  <tr>
+    <td class="header_top">development</td>
+  </tr>
+  <tr><td class="header_line"><img src="../media/empty.png" width="1" height="1" border="0" alt=""  /></td></tr>
+  <tr>
+    <td class="header_menu">
+        
+                                                        
+                                                                                                              		  [ <a href="../classtrees_development.html" class="menu">class tree: development</a> ]
+		  [ <a href="../elementindex_development.html" class="menu">index: development</a> ]
+		  	    [ <a href="../elementindex.html" class="menu">all elements</a> ]
+    </td>
+  </tr>
+  <tr><td class="header_line"><img src="../media/empty.png" width="1" height="1" border="0" alt=""  /></td></tr>
+</table>
+
+<table width="100%" border="0" cellpadding="0" cellspacing="0">
+  <tr valign="top">
+    <td width="200" class="menu">
+	<div id="ric">
+					<p><a href="../ric_README.html">README</a></p>
+			</div>
+	<div id="todolist">
+			<p><a href="../todolist.html">Todo List</a></p>
+	</div>
+      <b>Packages:</b><br />
+              <a href="../li_core.html">core</a><br />
+              <a href="../li_development.html">development</a><br />
+              <a href="../li_forum.html">forum</a><br />
+              <a href="../li_registration.html">registration</a><br />
+              <a href="../li_testing.html">testing</a><br />
+              <a href="../li_user.html">user</a><br />
+            <br /><br />
+                        <b>Files:</b><br />
+      	  <div class="package">
+			<a href="../development/_include---dev-functions.php.html">		dev-functions.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumAddThreadTest.php.html">		ForumAddThreadTest.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumCloseThreadTest.php.html">		ForumCloseThreadTest.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumDeleteThreadTest.php.html">		ForumDeleteThreadTest.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumDummyTest.php.html">		ForumDummyTest.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumGetCategoriesTest.php.html">		ForumGetCategoriesTest.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumGetThreadCategoryTest.php.html">		ForumGetThreadCategoryTest.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumGetThreadsTest.php.html">		ForumGetThreadsTest.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumSearchTest.php.html">		ForumSearchTest.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumViewThreadTest.php.html">		ForumViewThreadTest.php
+		</a><br>
+			<a href="../development/_session.php.html">		session.php
+		</a><br>
+	  </div><br />
+      
+      
+            <b>Classes:</b><br />
+        <div class="package">
+		    		<a href="../development/ForumAddThreadTest.html">ForumAddThreadTest</a><br />
+	    		<a href="../development/ForumCloseThreadTest.html">ForumCloseThreadTest</a><br />
+	    		<a href="../development/ForumDeleteThreadTest.html">ForumDeleteThreadTest</a><br />
+	    		<a href="../development/ForumDummyTest.html">ForumDummyTest</a><br />
+	    		<a href="../development/ForumGetCategoriesTest.html">ForumGetCategoriesTest</a><br />
+	    		<a href="../development/ForumGetThreadCategoryTest.html">ForumGetThreadCategoryTest</a><br />
+	    		<a href="../development/ForumGetThreadsTest.html">ForumGetThreadsTest</a><br />
+	    		<a href="../development/ForumSearchTest.html">ForumSearchTest</a><br />
+	    		<a href="../development/ForumViewThreadTest.html">ForumViewThreadTest</a><br />
+	  </div>
+                </td>
+    <td>
+      <table cellpadding="10" cellspacing="0" width="100%" border="0"><tr><td valign="top">
+
+<h1>Class: ForumGetThreadsTest</h1>
+Source Location: /forum/tests/ForumGetThreadsTest.php<br /><br />
+
+
+<table width="100%" border="0">
+<tr><td valign="top">
+
+<h3><a href="#class_details">Class Overview</a></h3>
+<pre>PHPUnit_Framework_TestCase
+   |
+   --ForumGetThreadsTest</pre><br />
+<div class="description">Ok, this isn't the best way to test...but it works.</div><br /><br />
+<h4>Author(s):</h4>
+<ul>
+          <li>Mark</li>
+      </ul>
+
+
+
+
+    
+
+        
+</td>
+
+<td valign="top">
+<h3><a href="#class_vars">Variables</a></h3>
+<ul>
+    <li><a href="../development/ForumGetThreadsTest.html#var$db">$db</a></li>
+    <li><a href="../development/ForumGetThreadsTest.html#var$listing">$listing</a></li>
+    <li><a href="../development/ForumGetThreadsTest.html#var$setupQ">$setupQ</a></li>
+    <li><a href="../development/ForumGetThreadsTest.html#var$teardownQ">$teardownQ</a></li>
+  </ul>
+</td>
+
+
+<td valign="top">
+<h3><a href="#class_methods">Methods</a></h3>
+<ul>
+    <li><a href="../development/ForumGetThreadsTest.html#methodaddListing">addListing</a></li>
+    <li><a href="../development/ForumGetThreadsTest.html#methodsetUp">setUp</a></li>
+    <li><a href="../development/ForumGetThreadsTest.html#methodtearDown">tearDown</a></li>
+    <li><a href="../development/ForumGetThreadsTest.html#methodtestGetHelpfulness">testGetHelpfulness</a></li>
+    <li><a href="../development/ForumGetThreadsTest.html#methodtestGetLiked">testGetLiked</a></li>
+    <li><a href="../development/ForumGetThreadsTest.html#methodtestGetNormal">testGetNormal</a></li>
+    <li><a href="../development/ForumGetThreadsTest.html#methodtestGetRecentComments">testGetRecentComments</a></li>
+    <li><a href="../development/ForumGetThreadsTest.html#methodtestGetRecentPosts">testGetRecentPosts</a></li>
+    <li><a href="../development/ForumGetThreadsTest.html#methodtestGetViews">testGetViews</a></li>
+    <li><a href="../development/ForumGetThreadsTest.html#methodverifyListings">verifyListings</a></li>
+  </ul>
+</td>
+
+</tr></table>
+<hr />
+
+<table width="100%" border="0"><tr>
+
+
+
+
+
+
+</tr></table>
+<hr />
+
+<a name="class_details"></a>
+<h3>Class Details</h3>
+<div class="tags">
+[line <a href="../__filesource/fsource_development__forumtestsForumGetThreadsTest.php.html#a29">29</a>]<br />
+Ok, this isn't the best way to test...but it works.<br /><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>author:</b>&nbsp;&nbsp;</td><td>Mark</td>
+  </tr>
+</table>
+</div>
+</div><br /><br />
+<div class="top">[ <a href="#top">Top</a> ]</div><br />
+
+<hr />
+<a name="class_vars"></a>
+<h3>Class Variables</h3>
+<div class="tags">
+	<a name="var$db"></a>
+	<p></p>
+	<h4>$db = <span class="value"></span></h4>
+	<p>[line <a href="../__filesource/fsource_development__forumtestsForumGetThreadsTest.php.html#a31">31</a>]</p>
+  <br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>access:</b>&nbsp;&nbsp;</td><td>protected</td>
+  </tr>
+</table>
+</div>
+
+  <br />
+	<div class="tags">
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td><b>Type:</b>&nbsp;&nbsp;</td>
+      <td>mixed</td>
+    </tr>
+      </table>
+	</div><br /><br />
+	<div class="top">[ <a href="#top">Top</a> ]</div><br />
+	<a name="var$listing"></a>
+	<p></p>
+	<h4>$listing = <span class="value"></span></h4>
+	<p>[line <a href="../__filesource/fsource_development__forumtestsForumGetThreadsTest.php.html#a34">34</a>]</p>
+  <br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>access:</b>&nbsp;&nbsp;</td><td>protected</td>
+  </tr>
+</table>
+</div>
+
+  <br />
+	<div class="tags">
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td><b>Type:</b>&nbsp;&nbsp;</td>
+      <td>mixed</td>
+    </tr>
+      </table>
+	</div><br /><br />
+	<div class="top">[ <a href="#top">Top</a> ]</div><br />
+	<a name="var$setupQ"></a>
+	<p></p>
+	<h4>$setupQ = <span class="value"></span></h4>
+	<p>[line <a href="../__filesource/fsource_development__forumtestsForumGetThreadsTest.php.html#a32">32</a>]</p>
+  <br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>access:</b>&nbsp;&nbsp;</td><td>protected</td>
+  </tr>
+</table>
+</div>
+
+  <br />
+	<div class="tags">
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td><b>Type:</b>&nbsp;&nbsp;</td>
+      <td>mixed</td>
+    </tr>
+      </table>
+	</div><br /><br />
+	<div class="top">[ <a href="#top">Top</a> ]</div><br />
+	<a name="var$teardownQ"></a>
+	<p></p>
+	<h4>$teardownQ = <span class="value"></span></h4>
+	<p>[line <a href="../__filesource/fsource_development__forumtestsForumGetThreadsTest.php.html#a33">33</a>]</p>
+  <br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>access:</b>&nbsp;&nbsp;</td><td>protected</td>
+  </tr>
+</table>
+</div>
+
+  <br />
+	<div class="tags">
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td><b>Type:</b>&nbsp;&nbsp;</td>
+      <td>mixed</td>
+    </tr>
+      </table>
+	</div><br /><br />
+	<div class="top">[ <a href="#top">Top</a> ]</div><br />
+</div><br />
+
+<hr />
+<a name="class_methods"></a>
+<h3>Class Methods</h3>
+<div class="tags">
+
+  <hr />
+	<a name="methodaddListing"></a>
+	<h3>method addListing <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__forumtestsForumGetThreadsTest.php.html#a36">36</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>void addListing(
+
+$contentID, 
+$title, 
+$authorId, 
+$authorFirst, 
+$authorLast, 
+$createDate, 
+$helpfulness, 
+$likes, 
+$dislikes, 
+$views)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+	
+		<br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>access:</b>&nbsp;&nbsp;</td><td>public</td>
+  </tr>
+</table>
+</div>
+<br /><br />
+
+	
+        <h4>Parameters:</h4>
+    <div class="tags">
+    <table border="0" cellspacing="0" cellpadding="0">
+          <tr>
+        <td class="type">&nbsp;&nbsp;</td>
+        <td><b>$contentID</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+          <tr>
+        <td class="type">&nbsp;&nbsp;</td>
+        <td><b>$title</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+          <tr>
+        <td class="type">&nbsp;&nbsp;</td>
+        <td><b>$authorId</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+          <tr>
+        <td class="type">&nbsp;&nbsp;</td>
+        <td><b>$authorFirst</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+          <tr>
+        <td class="type">&nbsp;&nbsp;</td>
+        <td><b>$authorLast</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+          <tr>
+        <td class="type">&nbsp;&nbsp;</td>
+        <td><b>$createDate</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+          <tr>
+        <td class="type">&nbsp;&nbsp;</td>
+        <td><b>$helpfulness</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+          <tr>
+        <td class="type">&nbsp;&nbsp;</td>
+        <td><b>$likes</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+          <tr>
+        <td class="type">&nbsp;&nbsp;</td>
+        <td><b>$dislikes</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+          <tr>
+        <td class="type">&nbsp;&nbsp;</td>
+        <td><b>$views</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+        </table>
+    </div><br />
+        <div class="top">[ <a href="#top">Top</a> ]</div>
+  </div>
+  <hr />
+	<a name="methodsetUp"></a>
+	<h3>method setUp <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__forumtestsForumGetThreadsTest.php.html#a52">52</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>void setUp(
+)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+	
+		<br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>access:</b>&nbsp;&nbsp;</td><td>public</td>
+  </tr>
+</table>
+</div>
+<br /><br />
+
+	
+        <div class="top">[ <a href="#top">Top</a> ]</div>
+  </div>
+  <hr />
+	<a name="methodtearDown"></a>
+	<h3>method tearDown <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__forumtestsForumGetThreadsTest.php.html#a182">182</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>void tearDown(
+)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+	
+		<br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>access:</b>&nbsp;&nbsp;</td><td>public</td>
+  </tr>
+</table>
+</div>
+<br /><br />
+
+	
+        <div class="top">[ <a href="#top">Top</a> ]</div>
+  </div>
+  <hr />
+	<a name="methodtestGetHelpfulness"></a>
+	<h3>method testGetHelpfulness <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__forumtestsForumGetThreadsTest.php.html#a212">212</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>void testGetHelpfulness(
+)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+	
+		<br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>access:</b>&nbsp;&nbsp;</td><td>public</td>
+  </tr>
+</table>
+</div>
+<br /><br />
+
+	
+        <div class="top">[ <a href="#top">Top</a> ]</div>
+  </div>
+  <hr />
+	<a name="methodtestGetLiked"></a>
+	<h3>method testGetLiked <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__forumtestsForumGetThreadsTest.php.html#a198">198</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>void testGetLiked(
+)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+	
+		<br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>access:</b>&nbsp;&nbsp;</td><td>public</td>
+  </tr>
+</table>
+</div>
+<br /><br />
+
+	
+        <div class="top">[ <a href="#top">Top</a> ]</div>
+  </div>
+  <hr />
+	<a name="methodtestGetNormal"></a>
+	<h3>method testGetNormal <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__forumtestsForumGetThreadsTest.php.html#a191">191</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>void testGetNormal(
+)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+	
+		<br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>access:</b>&nbsp;&nbsp;</td><td>public</td>
+  </tr>
+</table>
+</div>
+<br /><br />
+
+	
+        <div class="top">[ <a href="#top">Top</a> ]</div>
+  </div>
+  <hr />
+	<a name="methodtestGetRecentComments"></a>
+	<h3>method testGetRecentComments <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__forumtestsForumGetThreadsTest.php.html#a226">226</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>void testGetRecentComments(
+)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+	
+		<br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>access:</b>&nbsp;&nbsp;</td><td>public</td>
+  </tr>
+</table>
+</div>
+<br /><br />
+
+	
+        <div class="top">[ <a href="#top">Top</a> ]</div>
+  </div>
+  <hr />
+	<a name="methodtestGetRecentPosts"></a>
+	<h3>method testGetRecentPosts <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__forumtestsForumGetThreadsTest.php.html#a219">219</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>void testGetRecentPosts(
+)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+	
+		<br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>access:</b>&nbsp;&nbsp;</td><td>public</td>
+  </tr>
+</table>
+</div>
+<br /><br />
+
+	
+        <div class="top">[ <a href="#top">Top</a> ]</div>
+  </div>
+  <hr />
+	<a name="methodtestGetViews"></a>
+	<h3>method testGetViews <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__forumtestsForumGetThreadsTest.php.html#a205">205</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>void testGetViews(
+)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+	
+		<br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>access:</b>&nbsp;&nbsp;</td><td>public</td>
+  </tr>
+</table>
+</div>
+<br /><br />
+
+	
+        <div class="top">[ <a href="#top">Top</a> ]</div>
+  </div>
+  <hr />
+	<a name="methodverifyListings"></a>
+	<h3>method verifyListings <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__forumtestsForumGetThreadsTest.php.html#a233">233</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>void verifyListings(
+
+$indices, 
+$results)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+	
+		<br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>access:</b>&nbsp;&nbsp;</td><td>public</td>
+  </tr>
+</table>
+</div>
+<br /><br />
+
+	
+        <h4>Parameters:</h4>
+    <div class="tags">
+    <table border="0" cellspacing="0" cellpadding="0">
+          <tr>
+        <td class="type">&nbsp;&nbsp;</td>
+        <td><b>$indices</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+          <tr>
+        <td class="type">&nbsp;&nbsp;</td>
+        <td><b>$results</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+        </table>
+    </div><br />
+        <div class="top">[ <a href="#top">Top</a> ]</div>
+  </div>
+</div><br />
+
+
+        <div class="credit">
+		    <hr />
+		    Documentation generated on Wed, 05 May 2010 12:36:41 -0500 by <a href="http://www.phpdoc.org">phpDocumentor 1.4.3</a>
+	      </div>
+      </td></tr></table>
+    </td>
+  </tr>
+</table>
+
+</body>
+</html>

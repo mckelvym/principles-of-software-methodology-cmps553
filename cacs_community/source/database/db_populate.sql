@@ -1,0 +1,51 @@
+INSERT INTO authored VALUES(14,1);
+INSERT INTO authored VALUES(14,2);
+INSERT INTO authored VALUES(14,3);
+INSERT INTO authored VALUES(15,4);
+INSERT INTO authored VALUES(15,5);
+INSERT INTO authored VALUES(15,6);
+INSERT INTO authored VALUES(15,7);
+INSERT INTO authored VALUES(15,8);
+INSERT INTO category VALUES(1,'Accounts',NULL);
+INSERT INTO category VALUES(2,'Classes',NULL);
+INSERT INTO category VALUES(3,'About CACS',NULL);
+INSERT INTO category VALUES(4,'Lecture Series',NULL);
+INSERT INTO content VALUES(1,'Question',NULL,0,'2010-04-01 17:48:44',NULL,NULL,1,'Personal web page','web page site','Where do I go to setup my personal web page for CACS? I''m not sure where I need to put the files (webserver???) or how I can get to the page from my browser. Thanks,
+
+- Jimmy',NULL);
+INSERT INTO content VALUES(2,'Question',NULL,0,'2010-04-01 17:50:34',NULL,NULL,1,'Which prof is good for cmps553?','cmps553','I''ve not heard anything about the profs for cmps553 and I was wondering if it would be better to take with Lakhotia or Reiners. Any suggestions?',NULL);
+INSERT INTO content VALUES(3,'Question',NULL,0,'2010-04-01 17:52:26',NULL,NULL,1,'Why is my email address not hidden???','security','When I signed up to this website, I chose to keep my email address hidden, but I can still see it when I post to the forum? Help!!',NULL);
+INSERT INTO content VALUES(4,'Comment',1,0,'2010-04-01 18:40:11',NULL,NULL,1,'RE:Personal web page',NULL,'Hi, I''m having the same problem, but I know to get to the page it is http://www.cacs.louisiana.edu/~<your clid>, but I''m not sure where to put the files like you.',NULL);
+INSERT INTO content VALUES(5,'Comment',4,0,'2010-04-01 18:40:40',NULL,NULL,1,'RE:RE:Personal web page',NULL,'I meant to put http://www.cacs.louisiana.edu/~&lt;your clid&gt;',NULL);
+INSERT INTO content VALUES(6,'Question',NULL,0,'2010-04-01 18:45:30',NULL,NULL,1,'Ranking of CACS','','Hi, I''d like to know what is the ranking of CACS in the nation to other graduate schools for computer science? 
+
+How many masters and phd students do you graduate each year?',NULL);
+INSERT INTO content VALUES(7,'Question',NULL,0,'2010-04-01 19:54:51',NULL,NULL,1,'Upcoming lecturers','','Where can I found out about the upcoming lecture series and who the lecturers are?',NULL);
+INSERT INTO content VALUES(8,'Comment',7,0,'2010-04-01 19:56:36',NULL,NULL,1,'RE:Upcoming lecturers',NULL,'And also are the lectures open to the public?',NULL);
+INSERT INTO content_category VALUES(1,1);
+INSERT INTO content_category VALUES(2,2);
+INSERT INTO content_category VALUES(3,1);
+INSERT INTO content_category VALUES(6,3);
+INSERT INTO content_category VALUES(7,4);
+INSERT INTO forum_content VALUES(1,4);
+INSERT INTO forum_content VALUES(1,5);
+INSERT INTO forum_content VALUES(7,8);
+INSERT INTO read VALUES(14,1,'2010-04-01 17:51:15');
+INSERT INTO read VALUES(15,1,'2010-04-01 18:39:21');
+INSERT INTO read VALUES(15,1,'2010-04-01 18:40:12');
+INSERT INTO read VALUES(15,1,'2010-04-01 18:40:41');
+INSERT INTO read VALUES(15,6,'2010-04-01 18:45:33');
+INSERT INTO read VALUES(15,7,'2010-04-01 19:54:55');
+INSERT INTO read VALUES(15,7,'2010-04-01 19:56:08');
+INSERT INTO read VALUES(15,7,'2010-04-01 19:56:36');
+INSERT INTO user VALUES(7,'User7','Lastname7','user7@cc.com','9c6e1d77f5c51af9c3068b0f668e62fb4a17fe23','Registered',' ','e2929ec45','Student','None',' ',' ',' ',13,1,0,0,NULL,'2010-04-01 18:33:50');
+INSERT INTO user VALUES(8,'User','Gmail','user@gmail.com','af1b5e0c55cdb4756b7adb1073b4a6ae103d0a56','Registered','','b679fa84a','Student','None','','','',5,1,0,1,'2010-03-21 16:40:43','2010-04-01 18:33:50');
+INSERT INTO user VALUES(9,'Admin','GMail','admin@gmail.com','645a0574aba630feca51c2800def2bf024c0cf54','Registered','','c2c858e67','Faculty','SuperMod','','','',0,2,0,1,'2010-03-16 21:23:11','2010-04-01 18:33:50');
+INSERT INTO user VALUES(10,'Mark','McKelvy','jmm0468@louisiana.edu','9c6e1d77f5c51af9c3068b0f668e62fb4a17fe23','Approved','','e2929ec45','Student','Moderator','','','',0,3,0,1,'2010-04-01 19:29:56','2010-04-01 18:33:50');
+INSERT INTO user VALUES(11,'Kevin','Suir','kevin.suir@example.com','9c6e1d77f5c51af9c3068b0f668e62fb4a17fe23','Registered','','e2929ec45','Student','None','','','',0,1,0,1,'2010-03-18 22:41:51','2010-04-01 18:33:50');
+INSERT INTO user VALUES(12,'Charles','Ledoux','charles.ledoux@example.com','9c6e1d77f5c51af9c3068b0f668e62fb4a17fe23','Approved','','e2929ec45','Student','SuperMod','','','',0,1,0,1,'2010-03-23 15:06:03','2010-04-01 18:33:50');
+INSERT INTO user VALUES(13,'Kyle','Nunez','kyle.nunez@example.com','9c6e1d77f5c51af9c3068b0f668e62fb4a17fe23','Registered','','e2929ec45','Student','None','','','',0,0,0,1,NULL,'2010-04-01 18:33:50');
+INSERT INTO user VALUES(14,'Jimmy','Spaghetti','jmm0468@ull.edu','9c6e1d77f5c51af9c3068b0f668e62fb4a17fe23','Registered','','e2929ec45','Student','None','','','',0,0,0,0,'2010-04-01 17:45:08','2010-04-01 17:41:01');
+INSERT INTO user VALUES(15,'Adam','Key','monkeyseemonkeydoo@guerrillamailblock.com','9c6e1d77f5c51af9c3068b0f668e62fb4a17fe23','Registered','','e2929ec45','Student','None','','','',0,2,0,0,'2010-04-01 19:53:18','2010-04-01 18:37:50');
+INSERT INTO user_subscribes_content VALUES(15,1);
+INSERT INTO user_subscribes_content VALUES(15,7);

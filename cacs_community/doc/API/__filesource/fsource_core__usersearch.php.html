@@ -1,0 +1,138 @@
+<html>
+<head>
+<title>File Source for search.php</title>
+<link rel="stylesheet" type="text/css" href="../media/style.css">
+</head>
+<body>
+
+<table border="0" cellspacing="0" cellpadding="0" height="48" width="100%">
+  <tr>
+    <td class="header_top">core</td>
+  </tr>
+  <tr><td class="header_line"><img src="../media/empty.png" width="1" height="1" border="0" alt=""  /></td></tr>
+  <tr>
+    <td class="header_menu">
+        
+                                    
+                                                                                                                                  		  [ <a href="../classtrees_core.html" class="menu">class tree: core</a> ]
+		  [ <a href="../elementindex_core.html" class="menu">index: core</a> ]
+		  	    [ <a href="../elementindex.html" class="menu">all elements</a> ]
+    </td>
+  </tr>
+  <tr><td class="header_line"><img src="../media/empty.png" width="1" height="1" border="0" alt=""  /></td></tr>
+</table>
+
+<table width="100%" border="0" cellpadding="0" cellspacing="0">
+  <tr valign="top">
+    <td width="200" class="menu">
+	<div id="ric">
+					<p><a href="../ric_README.html">README</a></p>
+			</div>
+	<div id="todolist">
+			<p><a href="../todolist.html">Todo List</a></p>
+	</div>
+      <b>Packages:</b><br />
+              <a href="../li_core.html">core</a><br />
+              <a href="../li_development.html">development</a><br />
+              <a href="../li_forum.html">forum</a><br />
+              <a href="../li_registration.html">registration</a><br />
+              <a href="../li_testing.html">testing</a><br />
+              <a href="../li_user.html">user</a><br />
+            <br /><br />
+                  
+      
+                </td>
+    <td>
+      <table cellpadding="10" cellspacing="0" width="100%" border="0"><tr><td valign="top">
+
+<h1 align="center">Source for file search.php</h1>
+<p>Documentation is available at <a href="../core/_user---search.php.html">search.php</a></p>
+<div class="src-code">
+<ol><li><div class="src-line"><a name="a1"></a><span class="src-php">&lt;?</span></div></li>
+<li><div class="src-line"><a name="a2"></a><span class="src-doc">/**</span></div></li>
+<li><div class="src-line"><a name="a3"></a><span class="src-doc">&nbsp;*&nbsp;Page&nbsp;to&nbsp;search&nbsp;for&nbsp;a&nbsp;user.</span></div></li>
+<li><div class="src-line"><a name="a4"></a><span class="src-doc">&nbsp;*&nbsp;</span><span class="src-doc-coretag">@author</span><span class="src-doc">&nbsp;Charles&nbsp;LeDoux</span></div></li>
+<li><div class="src-line"><a name="a5"></a><span class="src-doc">&nbsp;*&nbsp;</span><span class="src-doc-tag">@date</span><span class="src-doc">&nbsp;Feb&nbsp;27,&nbsp;2010</span></div></li>
+<li><div class="src-line"><a name="a6"></a><span class="src-doc">&nbsp;*&nbsp;</span><span class="src-doc-coretag">@package</span><span class="src-doc">&nbsp;core</span></div></li>
+<li><div class="src-line"><a name="a7"></a><span class="src-doc">&nbsp;*/</span></div></li>
+<li><div class="src-line"><a name="a8"></a>&nbsp;</div></li>
+<li><div class="src-line"><a name="a9"></a><span class="src-comm">//Standard&nbsp;page&nbsp;opening</span></div></li>
+<li><div class="src-line"><a name="a10"></a><span class="src-var">$site_title</span>=<span class="src-str">&quot;User&nbsp;Search&quot;</span><span class="src-sym">;</span></div></li>
+<li><div class="src-line"><a name="a11"></a><span class="src-doc">/**</span></div></li>
+<li><div class="src-line"><a name="a12"></a><span class="src-doc">&nbsp;*&nbsp;Include&nbsp;common&nbsp;functionality</span></div></li>
+<li><div class="src-line"><a name="a13"></a><span class="src-doc">&nbsp;*/</span></div></li>
+<li><div class="src-line"><a name="a14"></a><span class="src-inc">include_once</span><span class="src-sym">(</span><span class="src-str">'include/user-common.php'</span><span class="src-sym">)</span><span class="src-sym">;</span></div></li>
+<li><div class="src-line"><a name="a15"></a><span class="src-php">?&gt;</span></div></li>
+<li><div class="src-line"><a name="a16"></a>&nbsp;</div></li>
+<li><div class="src-line"><a name="a17"></a><span class="src-php">&lt;?php</span></div></li>
+<li><div class="src-line"><a name="a18"></a><span class="src-comm">/*</span></div></li>
+<li><div class="src-line"><a name="a19"></a><span class="src-comm">&nbsp;*&nbsp;DATA&nbsp;SECTION</span></div></li>
+<li><div class="src-line"><a name="a20"></a><span class="src-comm">&nbsp;*/</span></div></li>
+<li><div class="src-line"><a name="a21"></a>&nbsp;</div></li>
+<li><div class="src-line"><a name="a22"></a><span class="src-comm">//Get&nbsp;GET&nbsp;and&nbsp;POST&nbsp;variables</span></div></li>
+<li><div class="src-line"><a name="a23"></a><span class="src-var">$search</span>=<a href="../core/_include---common.php.html#functionget">get</a><span class="src-sym">(</span><span class="src-str">'search'</span><span class="src-sym">)</span><span class="src-sym">;</span></div></li>
+<li><div class="src-line"><a name="a24"></a><span class="src-var">$first&nbsp;</span>=&nbsp;<a href="../core/_include---common.php.html#functionget">get</a><span class="src-sym">(</span><span class="src-str">'first'</span><span class="src-sym">)</span><span class="src-sym">;</span></div></li>
+<li><div class="src-line"><a name="a25"></a><span class="src-var">$last&nbsp;</span>=&nbsp;<a href="../core/_include---common.php.html#functionget">get</a><span class="src-sym">(</span><span class="src-str">'last'</span><span class="src-sym">)</span><span class="src-sym">;</span></div></li>
+<li><div class="src-line"><a name="a26"></a><span class="src-var">$email&nbsp;</span>=&nbsp;<a href="../core/_include---common.php.html#functionget">get</a><span class="src-sym">(</span><span class="src-str">'email'</span><span class="src-sym">)</span><span class="src-sym">;</span></div></li>
+<li><div class="src-line"><a name="a27"></a>&nbsp;</div></li>
+<li><div class="src-line"><a name="a28"></a><span class="src-comm">//&nbsp;Convert&nbsp;to&nbsp;boolean</span></div></li>
+<li><div class="src-line"><a name="a29"></a><span class="src-var">$first&nbsp;</span>=&nbsp;<span class="src-var">$first&nbsp;</span>==&nbsp;<span class="src-str">'checked'</span><span class="src-sym">;</span></div></li>
+<li><div class="src-line"><a name="a30"></a><span class="src-var">$last&nbsp;</span>=&nbsp;<span class="src-var">$last&nbsp;</span>==&nbsp;<span class="src-str">'checked'</span><span class="src-sym">;</span></div></li>
+<li><div class="src-line"><a name="a31"></a><span class="src-var">$email&nbsp;</span>=&nbsp;<span class="src-var">$email&nbsp;</span>==&nbsp;<span class="src-str">'checked'</span><span class="src-sym">;</span></div></li>
+<li><div class="src-line"><a name="a32"></a>&nbsp;</div></li>
+<li><div class="src-line"><a name="a33"></a><span class="src-comm">//Get&nbsp;full&nbsp;script&nbsp;path</span></div></li>
+<li><div class="src-line"><a name="a34"></a><span class="src-var">$script_path</span>=<a href="../core/_include---common.php.html#functioncurrent_script">current_script</a><span class="src-sym">(</span><span class="src-id">true</span><span class="src-sym">)</span><span class="src-sym">;</span></div></li>
+<li><div class="src-line"><a name="a35"></a><span class="src-key">if</span><span class="src-sym">(</span><span class="src-var">$search&nbsp;</span>!=&nbsp;<span class="src-str">&quot;&quot;</span><span class="src-sym">)</span><span class="src-sym">{</span></div></li>
+<li><div class="src-line"><a name="a36"></a>&nbsp;&nbsp;&nbsp;&nbsp;<span class="src-var">$script_path&nbsp;</span>=&nbsp;<span class="src-var">$script_path</span>.<span class="src-str">&quot;</span><span class="src-str">?search=<span class="src-var">$search</span></span><span class="src-str">&quot;</span><span class="src-sym">;</span></div></li>
+<li><div class="src-line"><a name="a37"></a><span class="src-sym">}</span></div></li>
+<li><div class="src-line"><a name="a38"></a>&nbsp;</div></li>
+<li><div class="src-line"><a name="a39"></a><span class="src-key">if</span><span class="src-sym">(</span><span class="src-var">$search&nbsp;</span>!=&nbsp;<span class="src-str">&quot;&quot;</span><span class="src-sym">)&nbsp;</span><span class="src-sym">{</span></div></li>
+<li><div class="src-line"><a name="a40"></a>&nbsp;&nbsp;&nbsp;&nbsp;<span class="src-var">$search_parameters&nbsp;</span>=&nbsp;<span class="src-num">0</span><span class="src-sym">;</span></div></li>
+<li><div class="src-line"><a name="a41"></a>&nbsp;&nbsp;&nbsp;&nbsp;<span class="src-key">if&nbsp;</span><span class="src-sym">(</span><span class="src-var">$first</span><span class="src-sym">)</span></div></li>
+<li><div class="src-line"><a name="a42"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="src-var">$search_parameters&nbsp;</span>=&nbsp;<span class="src-sym">(</span><span class="src-var">$search_parameters&nbsp;</span>|&nbsp;<span class="src-id"><a href="../user/_user---include---user-data-query.php.html#defineSEARCH_FIRST">SEARCH_FIRST</a></span><span class="src-sym">)</span><span class="src-sym">;</span></div></li>
+<li><div class="src-line"><a name="a43"></a>&nbsp;&nbsp;&nbsp;&nbsp;<span class="src-key">if&nbsp;</span><span class="src-sym">(</span><span class="src-var">$last</span><span class="src-sym">)</span></div></li>
+<li><div class="src-line"><a name="a44"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="src-var">$search_parameters&nbsp;</span>=&nbsp;<span class="src-sym">(</span><span class="src-var">$search_parameters&nbsp;</span>|&nbsp;<span class="src-id"><a href="../user/_user---include---user-data-query.php.html#defineSEARCH_LAST">SEARCH_LAST</a></span><span class="src-sym">)</span><span class="src-sym">;</span></div></li>
+<li><div class="src-line"><a name="a45"></a>&nbsp;&nbsp;&nbsp;&nbsp;<span class="src-key">if&nbsp;</span><span class="src-sym">(</span><span class="src-var">$email</span><span class="src-sym">)</span></div></li>
+<li><div class="src-line"><a name="a46"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="src-var">$search_parameters&nbsp;</span>=&nbsp;<span class="src-sym">(</span><span class="src-var">$search_parameters&nbsp;</span>|&nbsp;<span class="src-id"><a href="../user/_user---include---user-data-query.php.html#defineSEARCH_EMAIL">SEARCH_EMAIL</a></span><span class="src-sym">)</span><span class="src-sym">;</span></div></li>
+<li><div class="src-line"><a name="a47"></a>&nbsp;&nbsp;&nbsp;&nbsp;<span class="src-var">$user_data</span>=<a href="../user/_user---include---user-data-query.php.html#functionsearchUser">searchUser</a><span class="src-sym">(</span><span class="src-var">$db</span><span class="src-sym">,&nbsp;</span><span class="src-var">$search</span><span class="src-sym">,&nbsp;</span><span class="src-var">$first</span><span class="src-sym">,&nbsp;</span><span class="src-var">$last</span><span class="src-sym">,&nbsp;</span><span class="src-var">$email</span><span class="src-sym">)</span><span class="src-sym">;</span></div></li>
+<li><div class="src-line"><a name="a48"></a><span class="src-sym">}</span></div></li>
+<li><div class="src-line"><a name="a49"></a><span class="src-key">else&nbsp;</span><span class="src-sym">{</span></div></li>
+<li><div class="src-line"><a name="a50"></a>&nbsp;&nbsp;&nbsp;&nbsp;<span class="src-var">$user_data&nbsp;</span>=&nbsp;<span class="src-id">false</span><span class="src-sym">;</span></div></li>
+<li><div class="src-line"><a name="a51"></a><span class="src-sym">}</span></div></li>
+<li><div class="src-line"><a name="a52"></a>&nbsp;</div></li>
+<li><div class="src-line"><a name="a53"></a>&nbsp;</div></li>
+<li><div class="src-line"><a name="a54"></a><span class="src-php">?&gt;</span></div></li>
+<li><div class="src-line"><a name="a55"></a>&nbsp;</div></li>
+<li><div class="src-line"><a name="a56"></a>&nbsp;</div></li>
+<li><div class="src-line"><a name="a57"></a><span class="src-php">&lt;?php</span></div></li>
+<li><div class="src-line"><a name="a58"></a><span class="src-comm">/*</span></div></li>
+<li><div class="src-line"><a name="a59"></a><span class="src-comm">&nbsp;*&nbsp;BUSINESS&nbsp;SECTION</span></div></li>
+<li><div class="src-line"><a name="a60"></a><span class="src-comm">&nbsp;*/</span></div></li>
+<li><div class="src-line"><a name="a61"></a>&nbsp;</div></li>
+<li><div class="src-line"><a name="a62"></a><span class="src-php">?&gt;</span></div></li>
+<li><div class="src-line"><a name="a63"></a>&nbsp;</div></li>
+<li><div class="src-line"><a name="a64"></a>&nbsp;</div></li>
+<li><div class="src-line"><a name="a65"></a><span class="src-php">&lt;?php</span></div></li>
+<li><div class="src-line"><a name="a66"></a><span class="src-comm">/*</span></div></li>
+<li><div class="src-line"><a name="a67"></a><span class="src-comm">&nbsp;*&nbsp;PRESENTATION&nbsp;SECTION</span></div></li>
+<li><div class="src-line"><a name="a68"></a><span class="src-comm">&nbsp;*/</span></div></li>
+<li><div class="src-line"><a name="a69"></a>&nbsp;</div></li>
+<li><div class="src-line"><a name="a70"></a><span class="src-comm">//Display&nbsp;HTML</span></div></li>
+<li><div class="src-line"><a name="a71"></a><span class="src-doc">/**</span></div></li>
+<li><div class="src-line"><a name="a72"></a><span class="src-doc">&nbsp;*&nbsp;Display&nbsp;HTML.</span></div></li>
+<li><div class="src-line"><a name="a73"></a><span class="src-doc">&nbsp;*/</span></div></li>
+<li><div class="src-line"><a name="a74"></a><span class="src-inc">include_once&nbsp;</span><span class="src-id">HTML_PATH</span>.<span class="src-str">'search.php'</span><span class="src-sym">;</span></div></li>
+<li><div class="src-line"><a name="a75"></a><span class="src-php">?&gt;</span></div></li>
+</ol>
+</div>
+        <div class="credit">
+		    <hr />
+		    Documentation generated on Wed, 05 May 2010 12:36:48 -0500 by <a href="http://www.phpdoc.org">phpDocumentor 1.4.3</a>
+	      </div>
+      </td></tr></table>
+    </td>
+  </tr>
+</table>
+
+</body>
+</html>

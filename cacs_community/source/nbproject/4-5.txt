@@ -1,0 +1,11 @@
+Set up unpublishing threads to use setForumContentPublished.
+
+Moved sort form to below inital post to differentiate it.
+
+Added reply form on thread view page.  Replies to initial post.
+
+Only display reply link on last nested thread.
+
+-----------------------------------------------------------------------
+
+

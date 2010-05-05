@@ -1,0 +1,729 @@
+<html>
+<head>
+<title>Docs for page dev-functions.php</title>
+<link rel="stylesheet" type="text/css" href="../media/style.css">
+</head>
+<body>
+
+<table border="0" cellspacing="0" cellpadding="0" height="48" width="100%">
+  <tr>
+    <td class="header_top">development</td>
+  </tr>
+  <tr><td class="header_line"><img src="../media/empty.png" width="1" height="1" border="0" alt=""  /></td></tr>
+  <tr>
+    <td class="header_menu">
+        
+                                                        
+                                                                                                              		  [ <a href="../classtrees_development.html" class="menu">class tree: development</a> ]
+		  [ <a href="../elementindex_development.html" class="menu">index: development</a> ]
+		  	    [ <a href="../elementindex.html" class="menu">all elements</a> ]
+    </td>
+  </tr>
+  <tr><td class="header_line"><img src="../media/empty.png" width="1" height="1" border="0" alt=""  /></td></tr>
+</table>
+
+<table width="100%" border="0" cellpadding="0" cellspacing="0">
+  <tr valign="top">
+    <td width="200" class="menu">
+	<div id="ric">
+					<p><a href="../ric_README.html">README</a></p>
+			</div>
+	<div id="todolist">
+			<p><a href="../todolist.html">Todo List</a></p>
+	</div>
+      <b>Packages:</b><br />
+              <a href="../li_core.html">core</a><br />
+              <a href="../li_development.html">development</a><br />
+              <a href="../li_forum.html">forum</a><br />
+              <a href="../li_registration.html">registration</a><br />
+              <a href="../li_testing.html">testing</a><br />
+              <a href="../li_user.html">user</a><br />
+            <br /><br />
+                        <b>Files:</b><br />
+      	  <div class="package">
+			<a href="../development/_include---dev-functions.php.html">		dev-functions.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumAddThreadTest.php.html">		ForumAddThreadTest.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumCloseThreadTest.php.html">		ForumCloseThreadTest.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumDeleteThreadTest.php.html">		ForumDeleteThreadTest.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumDummyTest.php.html">		ForumDummyTest.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumGetCategoriesTest.php.html">		ForumGetCategoriesTest.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumGetThreadCategoryTest.php.html">		ForumGetThreadCategoryTest.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumGetThreadsTest.php.html">		ForumGetThreadsTest.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumSearchTest.php.html">		ForumSearchTest.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumViewThreadTest.php.html">		ForumViewThreadTest.php
+		</a><br>
+			<a href="../development/_session.php.html">		session.php
+		</a><br>
+	  </div><br />
+      
+      
+            <b>Classes:</b><br />
+        <div class="package">
+		    		<a href="../development/ForumAddThreadTest.html">ForumAddThreadTest</a><br />
+	    		<a href="../development/ForumCloseThreadTest.html">ForumCloseThreadTest</a><br />
+	    		<a href="../development/ForumDeleteThreadTest.html">ForumDeleteThreadTest</a><br />
+	    		<a href="../development/ForumDummyTest.html">ForumDummyTest</a><br />
+	    		<a href="../development/ForumGetCategoriesTest.html">ForumGetCategoriesTest</a><br />
+	    		<a href="../development/ForumGetThreadCategoryTest.html">ForumGetThreadCategoryTest</a><br />
+	    		<a href="../development/ForumGetThreadsTest.html">ForumGetThreadsTest</a><br />
+	    		<a href="../development/ForumSearchTest.html">ForumSearchTest</a><br />
+	    		<a href="../development/ForumViewThreadTest.html">ForumViewThreadTest</a><br />
+	  </div>
+                </td>
+    <td>
+      <table cellpadding="10" cellspacing="0" width="100%" border="0"><tr><td valign="top">
+
+<h1>Procedural File: dev-functions.php</h1>
+Source Location: /include/dev-functions.php<br /><br />
+
+<br>
+<br>
+
+
+<h2>Page Details:</h2>
+A collection of various functions used to make development easier.<br /><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>author:</b>&nbsp;&nbsp;</td><td>Charles LeDoux</td>
+  </tr>
+  <tr>
+    <td><b>date:</b>&nbsp;&nbsp;</td><td>March 16, 2010</td>
+  </tr>
+  <tr>
+    <td><b>filesource:</b>&nbsp;&nbsp;</td><td><a href="../__filesource/fsource_development__includedev-functions.php.html">Source Code for this file</a></td>
+  </tr>
+</table>
+</div>
+<br /><br />
+<br /><br />
+<br /><br />
+<br />
+  <hr />
+	<a name="functionbackupDatabase"></a>
+	<h3>backupDatabase <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__includedev-functions.php.html#a202">202</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>Returns backupDatabase(
+)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Backs up the current database to database_backup.sq3.<br /><br /><p>This is akin to copying the file and does not generate the sql.</p><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>true on success, false on failure</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functionclearDatabase"></a>
+	<h3>clearDatabase <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__includedev-functions.php.html#a64">64</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>Returns clearDatabase(
+<a href="../core/dbinfo.html">dbinfo</a> $db, [bool $p_file = false], [ $p_name = &amp;quot;&amp;quot;], [string $p_path = &amp;quot;&amp;quot;])</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Clear database of any data.<br /><br /><p>Does not delete the tables, just the data in the tables.</p><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>true on success, false on failure</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>The database link</td>
+      </tr>
+		      <tr>
+        <td class="type">bool&nbsp;&nbsp;</td>
+        <td><b>$p_file</b>&nbsp;&nbsp;</td>
+        <td>Use an external file or generate data from sqlite.  Defaults to generating needed sql statements.</td>
+      </tr>
+		      <tr>
+        <td class="type">string&nbsp;&nbsp;</td>
+        <td><b>$p_path</b>&nbsp;&nbsp;</td>
+        <td>If $p_file, the path to the sql file.  Will default to  db_delete.sql in the directory specified by getSqlArrayFromFile()</td>
+      </tr>
+		      <tr>
+        <td class="type">&nbsp;&nbsp;</td>
+        <td><b>$p_name</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functioncreateDatabase"></a>
+	<h3>createDatabase <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__includedev-functions.php.html#a48">48</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>Returns createDatabase(
+<a href="../core/dbinfo.html">dbinfo</a> $db)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Create the tables and triggers.<br /><br /><p>Will give an error if any of the tables or triggers already exist.  Based on the .schema output</p><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>true on success, false on failure</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>The database link</td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functiondropDatabase"></a>
+	<h3>dropDatabase <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__includedev-functions.php.html#a131">131</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>Returns dropDatabase(
+<a href="../core/dbinfo.html">dbinfo</a> $db)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Drop all tables and triggers.<br /><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>true on success, false on failure</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>The database link</td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functiondropDatabaseTables"></a>
+	<h3>dropDatabaseTables <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__includedev-functions.php.html#a89">89</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>Returns dropDatabaseTables(
+<a href="../core/dbinfo.html">dbinfo</a> $db, [bool $p_file = false], [ $p_name = &amp;quot;&amp;quot;], [string $p_path = &amp;quot;&amp;quot;])</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Drop all tables in database.<br /><br /><p>Does not drop triggers.</p><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>true on success, false on failure</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>The database link</td>
+      </tr>
+		      <tr>
+        <td class="type">bool&nbsp;&nbsp;</td>
+        <td><b>$p_file</b>&nbsp;&nbsp;</td>
+        <td>Use an external file or generate data from sqlite.  Defaults to generating needed sql statements.</td>
+      </tr>
+		      <tr>
+        <td class="type">string&nbsp;&nbsp;</td>
+        <td><b>$p_path</b>&nbsp;&nbsp;</td>
+        <td>If $p_file, the path to the sql file.  Will default to  db_drop_tables.sql in the directory specified by getSqlArrayFromFile()</td>
+      </tr>
+		      <tr>
+        <td class="type">&nbsp;&nbsp;</td>
+        <td><b>$p_name</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functiondropDatabaseTriggers"></a>
+	<h3>dropDatabaseTriggers <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__includedev-functions.php.html#a113">113</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>Returns dropDatabaseTriggers(
+<a href="../core/dbinfo.html">dbinfo</a> $db, [bool $p_file = false], [ $p_name = &amp;quot;&amp;quot;], [string $p_path = &amp;quot;&amp;quot;])</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Drop all triggers in database.<br /><br /><p>Does not drop tables.</p><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>true on success, false on failure</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>The database link</td>
+      </tr>
+		      <tr>
+        <td class="type">bool&nbsp;&nbsp;</td>
+        <td><b>$p_file</b>&nbsp;&nbsp;</td>
+        <td>Use an external file or generate data from sqlite.  Defaults to generating needed sql statements.</td>
+      </tr>
+		      <tr>
+        <td class="type">string&nbsp;&nbsp;</td>
+        <td><b>$p_path</b>&nbsp;&nbsp;</td>
+        <td>If $p_file, the path to the sql file.  Will default to  db_drop_triggers.sql in the directory specified by getSqlArrayFromFile()</td>
+      </tr>
+		      <tr>
+        <td class="type">&nbsp;&nbsp;</td>
+        <td><b>$p_name</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functiondump_var"></a>
+	<h3>dump_var <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__includedev-functions.php.html#a26">26</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>void dump_var(
+mixed $p_var)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Uses function var_dump to display variable surrounded with PRE tags<br /><br />    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type">mixed&nbsp;&nbsp;</td>
+        <td><b>$p_var</b>&nbsp;&nbsp;</td>
+        <td>The variable to dump</td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functionexecuteBatchSql"></a>
+	<h3>executeBatchSql <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__includedev-functions.php.html#a191">191</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>bool executeBatchSql(
+<a href="../core/dbinfo.html">dbinfo</a> $db, string $p_path)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Execute many sql statements stored in a .sql file.<br /><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>true on success, false otherwise</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>The database link</td>
+      </tr>
+		      <tr>
+        <td class="type">string&nbsp;&nbsp;</td>
+        <td><b>$p_path</b>&nbsp;&nbsp;</td>
+        <td>absolute path to the sql file</td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functionexecuteSqlArray"></a>
+	<h3>executeSqlArray <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__includedev-functions.php.html#a234">234</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>bool executeSqlArray(
+<a href="../core/dbinfo.html">dbinfo</a> $db, array $sql_array)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Execute an array of sql statements one at a time on the database.<br /><br /><p>Not very useful for SELECT statements.  Very useful for insert statements.</p><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>true on success, false otherwise</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>Database link</td>
+      </tr>
+		      <tr>
+        <td class="type">array&nbsp;&nbsp;</td>
+        <td><b>$sql_array</b>&nbsp;&nbsp;</td>
+        <td>Array of sql statements to execute.</td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functiongetSqlArrayFromFile"></a>
+	<h3>getSqlArrayFromFile <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__includedev-functions.php.html#a273">273</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code><type> getSqlArrayFromFile(
+string $p_name, [string $p_path = &amp;quot;&amp;quot;], [bool $quick = false])</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Derive an array of sql statements from a file.<br /><br /><p>There is no validation done on the file to ensure the sql is correct.  It is  assumed that it is.</p><br />    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type">string&nbsp;&nbsp;</td>
+        <td><b>$p_path</b>&nbsp;&nbsp;</td>
+        <td>Optional absolute path to the .sql file.  Defaults to  DATABASE_PATH</td>
+      </tr>
+		      <tr>
+        <td class="type">string&nbsp;&nbsp;</td>
+        <td><b>$p_name</b>&nbsp;&nbsp;</td>
+        <td>Name of the .sql file.</td>
+      </tr>
+		      <tr>
+        <td class="type">bool&nbsp;&nbsp;</td>
+        <td><b>$quick</b>&nbsp;&nbsp;</td>
+        <td>Indicates whether or not to do quick processing of the file.  Do not use this unless you fully understand what can happen.  Quick processing  doesn't handle line breaks very well, and doesn't give much in the way of speed.</td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functiongetSqlArrayFromQuery"></a>
+	<h3>getSqlArrayFromQuery <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__includedev-functions.php.html#a329">329</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>array getSqlArrayFromQuery(
+<a href="../core/dbinfo.html">dbinfo</a> $db, string $p_action, string $p_type)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Build a set of sql queries based on the values of $p_action and $p_type.<br /><br /><p>The query used is &quot;SELECT :action  || name || ';' FROM sqlite_master WHERE type = :type&quot;</p><p>Examples of :action include &quot;DELETE FROM &quot; and &quot;DROP IF EXISTS &quot;</p><p>Examples of :type include &quot;table&quot; and &quot;trigger&quot;</p><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>An array of sql statements</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>Database link</td>
+      </tr>
+		      <tr>
+        <td class="type">string&nbsp;&nbsp;</td>
+        <td><b>$p_action</b>&nbsp;&nbsp;</td>
+        <td>The action for the queries being built</td>
+      </tr>
+		      <tr>
+        <td class="type">string&nbsp;&nbsp;</td>
+        <td><b>$p_type</b>&nbsp;&nbsp;</td>
+        <td>The type for the queries being built</td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functionpopulateDatabase"></a>
+	<h3>populateDatabase <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__includedev-functions.php.html#a164">164</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>Returns populateDatabase(
+<a href="../core/dbinfo.html">dbinfo</a> $db, [string $p_path = &amp;quot;&amp;quot;], bool $p_file)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Insert data in dp_populate.sql.<br /><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>true on success, false on failure</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>The database link</td>
+      </tr>
+		      <tr>
+        <td class="type">bool&nbsp;&nbsp;</td>
+        <td><b>$p_file</b>&nbsp;&nbsp;</td>
+        <td>Use an external file or generate data from sqlite.  Defaults to generating needed sql statements.</td>
+      </tr>
+		      <tr>
+        <td class="type">string&nbsp;&nbsp;</td>
+        <td><b>$p_path</b>&nbsp;&nbsp;</td>
+        <td>If $p_file, the path to the sql file.  Will default to  db_populate.sql in the directory specified by getSqlArrayFromFile()</td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functionprint_html"></a>
+	<h3>print_html <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__includedev-functions.php.html#a37">37</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>void print_html(
+string $p_var)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Print an encoded html string.<br /><br /><p>Convert html with htmlentities function and echo.</p><br />    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type">string&nbsp;&nbsp;</td>
+        <td><b>$p_var</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functionprint_var"></a>
+	<h3>print_var <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__includedev-functions.php.html#a16">16</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>void print_var(
+mixed $p_var)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Prints variable information is a human readable format.<br /><br /><p>Uses print_r() surounded with <pre></pre> to preserve formatting.</p><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>author:</b>&nbsp;&nbsp;</td><td>Charles LeDoux</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type">mixed&nbsp;&nbsp;</td>
+        <td><b>$p_var</b>&nbsp;&nbsp;</td>
+        <td>The variable to print</td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functionrestoreDatabase"></a>
+	<h3>restoreDatabase <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__includedev-functions.php.html#a214">214</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>Returns restoreDatabase(
+)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Restore the database from database_backup.sq3.<br /><br /><p>Must create the backup with backupDatabase before restoring, else will be  restoring to an old database.</p><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>true on success, false on failure</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functionsetTestDatabase"></a>
+	<h3>setTestDatabase <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__includedev-functions.php.html#a178">178</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>Returns setTestDatabase(
+ $db, string $p_file)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Set up the test database.<br /><br /><p>Looks in the path /source/database/tests/ for the file $p_file and  executes it against the site's database.  This does not reset the database before running the sql file.</p><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>true on success, false on failure</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type">string&nbsp;&nbsp;</td>
+        <td><b>$p_file</b>&nbsp;&nbsp;</td>
+        <td>The name of the sql file to run</td>
+      </tr>
+		      <tr>
+        <td class="type">&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+  <hr />
+	<a name="functionunDumpDatabase"></a>
+	<h3>unDumpDatabase <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__includedev-functions.php.html#a148">148</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>Returns unDumpDatabase(
+<a href="../core/dbinfo.html">dbinfo</a> $db, [ $path = &amp;quot;&amp;quot;], bool $p_file, string $p_path)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+
+		Load database from sql dump file.<br /><br /><p>Will give errors if any tables still exist.</p><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>true on success, false on failure</td>
+  </tr>
+</table>
+</div>
+    <br /><br />
+	
+    		<h4>Parameters</h4>
+    <table border="0" cellspacing="0" cellpadding="0">
+		      <tr>
+        <td class="type"><a href="../core/dbinfo.html">dbinfo</a>&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>The database link</td>
+      </tr>
+		      <tr>
+        <td class="type">bool&nbsp;&nbsp;</td>
+        <td><b>$p_file</b>&nbsp;&nbsp;</td>
+        <td>Use an external file or generate data from sqlite.  Defaults to generating needed sql statements.</td>
+      </tr>
+		      <tr>
+        <td class="type">string&nbsp;&nbsp;</td>
+        <td><b>$p_path</b>&nbsp;&nbsp;</td>
+        <td>If $p_file, the path to the sql file.  Will default to  db_dump.sql in the directory specified by getSqlArrayFromFile()</td>
+      </tr>
+		      <tr>
+        <td class="type">&nbsp;&nbsp;</td>
+        <td><b>$path</b>&nbsp;&nbsp;</td>
+        <td></td>
+      </tr>
+				</table>
+    	<div class="top">[ <a href="#top">Top</a> ]</div><br /><br />
+	</div>
+
+        <div class="credit">
+		    <hr />
+		    Documentation generated on Wed, 05 May 2010 12:36:33 -0500 by <a href="http://www.phpdoc.org">phpDocumentor 1.4.3</a>
+	      </div>
+      </td></tr></table>
+    </td>
+  </tr>
+</table>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+ul, ul li {
+    list-style:none;
+    text-decoration:none;
+	padding: 0 5px 0 0;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+ul.breadcrumbs { float: left;}
+ul.breadcrumbs li {
+	display: inline;
+	padding-right: 2px;
+	font-size: 12px;
+}
+li.main {
+	background-color:#BCBCBC;
+	width:100%;
+}
+
+li.sub {
+	background-color:#DDDDDD;
+	width:100%;
+	margin-bottom: 5px;
+	font-size:0.9em;
+}
+hr { margin: 10px 0; }
+
+#wrapper { padding: 0px 10px; }
+#threadsHead, #threadsList, #actions, #categories { width:100%;}
+#sortTypeTitle, #chooseCat { float:left; }
+#sortForm, #searchThreads { float:right; text-align:right; }
+#chooseCat, #chooseCat input, #chooseCat select { font-size: 12px; }
+#searchThreads { width: 33%; background-color: #DDD; border: 1px solid #666; }
+#searchThreads form, #searchThreads a { padding: 5px; }
+#searchThreads hr {margin: 5px; }
+#newThread {padding-top: 35px; }
+#paging { text-align: center; }
+
+.left { float:left; width: 66%; }
+.threadTitle { float:left; width:75%; }
+.threadAuthor { float: right; text-align: right; width: 25%;}
+.clearfix:after {
+    content: ".";
+    display: block;
+    height: 0;
+    clear: both;
+    visibility: hidden;
+    font-size: 0;
+    }
+.clearfix { display: inline-block; }

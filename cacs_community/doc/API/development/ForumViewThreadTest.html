@@ -1,0 +1,462 @@
+<html>
+<head>
+<title>Docs For Class ForumViewThreadTest</title>
+<link rel="stylesheet" type="text/css" href="../media/style.css">
+</head>
+<body>
+
+<table border="0" cellspacing="0" cellpadding="0" height="48" width="100%">
+  <tr>
+    <td class="header_top">development</td>
+  </tr>
+  <tr><td class="header_line"><img src="../media/empty.png" width="1" height="1" border="0" alt=""  /></td></tr>
+  <tr>
+    <td class="header_menu">
+        
+                                                        
+                                                                                                              		  [ <a href="../classtrees_development.html" class="menu">class tree: development</a> ]
+		  [ <a href="../elementindex_development.html" class="menu">index: development</a> ]
+		  	    [ <a href="../elementindex.html" class="menu">all elements</a> ]
+    </td>
+  </tr>
+  <tr><td class="header_line"><img src="../media/empty.png" width="1" height="1" border="0" alt=""  /></td></tr>
+</table>
+
+<table width="100%" border="0" cellpadding="0" cellspacing="0">
+  <tr valign="top">
+    <td width="200" class="menu">
+	<div id="ric">
+					<p><a href="../ric_README.html">README</a></p>
+			</div>
+	<div id="todolist">
+			<p><a href="../todolist.html">Todo List</a></p>
+	</div>
+      <b>Packages:</b><br />
+              <a href="../li_core.html">core</a><br />
+              <a href="../li_development.html">development</a><br />
+              <a href="../li_forum.html">forum</a><br />
+              <a href="../li_registration.html">registration</a><br />
+              <a href="../li_testing.html">testing</a><br />
+              <a href="../li_user.html">user</a><br />
+            <br /><br />
+                        <b>Files:</b><br />
+      	  <div class="package">
+			<a href="../development/_include---dev-functions.php.html">		dev-functions.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumAddThreadTest.php.html">		ForumAddThreadTest.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumCloseThreadTest.php.html">		ForumCloseThreadTest.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumDeleteThreadTest.php.html">		ForumDeleteThreadTest.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumDummyTest.php.html">		ForumDummyTest.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumGetCategoriesTest.php.html">		ForumGetCategoriesTest.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumGetThreadCategoryTest.php.html">		ForumGetThreadCategoryTest.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumGetThreadsTest.php.html">		ForumGetThreadsTest.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumSearchTest.php.html">		ForumSearchTest.php
+		</a><br>
+			<a href="../development/_forum---tests---ForumViewThreadTest.php.html">		ForumViewThreadTest.php
+		</a><br>
+			<a href="../development/_session.php.html">		session.php
+		</a><br>
+	  </div><br />
+      
+      
+            <b>Classes:</b><br />
+        <div class="package">
+		    		<a href="../development/ForumAddThreadTest.html">ForumAddThreadTest</a><br />
+	    		<a href="../development/ForumCloseThreadTest.html">ForumCloseThreadTest</a><br />
+	    		<a href="../development/ForumDeleteThreadTest.html">ForumDeleteThreadTest</a><br />
+	    		<a href="../development/ForumDummyTest.html">ForumDummyTest</a><br />
+	    		<a href="../development/ForumGetCategoriesTest.html">ForumGetCategoriesTest</a><br />
+	    		<a href="../development/ForumGetThreadCategoryTest.html">ForumGetThreadCategoryTest</a><br />
+	    		<a href="../development/ForumGetThreadsTest.html">ForumGetThreadsTest</a><br />
+	    		<a href="../development/ForumSearchTest.html">ForumSearchTest</a><br />
+	    		<a href="../development/ForumViewThreadTest.html">ForumViewThreadTest</a><br />
+	  </div>
+                </td>
+    <td>
+      <table cellpadding="10" cellspacing="0" width="100%" border="0"><tr><td valign="top">
+
+<h1>Class: ForumViewThreadTest</h1>
+Source Location: /forum/tests/ForumViewThreadTest.php<br /><br />
+
+
+<table width="100%" border="0">
+<tr><td valign="top">
+
+<h3><a href="#class_details">Class Overview</a></h3>
+<pre>PHPUnit_Framework_TestCase
+   |
+   --ForumViewThreadTest</pre><br />
+<div class="description">Test the view-thread.php script.</div><br /><br />
+
+
+
+
+
+
+        
+</td>
+
+<td valign="top">
+<h3><a href="#class_vars">Variables</a></h3>
+<ul>
+    <li><a href="../development/ForumViewThreadTest.html#var$verbose">$verbose</a></li>
+  </ul>
+</td>
+
+
+<td valign="top">
+<h3><a href="#class_methods">Methods</a></h3>
+<ul>
+    <li><a href="../development/ForumViewThreadTest.html#methodgetTestPostData">getTestPostData</a></li>
+    <li><a href="../development/ForumViewThreadTest.html#methodgetTestUserData">getTestUserData</a></li>
+    <li><a href="../development/ForumViewThreadTest.html#methodproviderOrderBy">providerOrderBy</a></li>
+    <li><a href="../development/ForumViewThreadTest.html#methodproviderThreadView">providerThreadView</a></li>
+    <li><a href="../development/ForumViewThreadTest.html#methodsetUpBeforeClass">setUpBeforeClass</a></li>
+    <li><a href="../development/ForumViewThreadTest.html#methodtestOrderBy">testOrderBy</a></li>
+    <li><a href="../development/ForumViewThreadTest.html#methodtestThreadView">testThreadView</a></li>
+  </ul>
+</td>
+
+</tr></table>
+<hr />
+
+<table width="100%" border="0"><tr>
+
+
+
+
+
+
+</tr></table>
+<hr />
+
+<a name="class_details"></a>
+<h3>Class Details</h3>
+<div class="tags">
+[line <a href="../__filesource/fsource_development__forumtestsForumViewThreadTest.php.html#a24">24</a>]<br />
+Test the view-thread.php script.<br /><br /></div><br /><br />
+<div class="top">[ <a href="#top">Top</a> ]</div><br />
+
+<hr />
+<a name="class_vars"></a>
+<h3>Class Variables</h3>
+<div class="tags">
+	<a name="var$verbose"></a>
+	<p></p>
+	<h4>$verbose = <span class="value">&nbsp;false</span></h4>
+	<p>[line <a href="../__filesource/fsource_development__forumtestsForumViewThreadTest.php.html#a38">38</a>]</p>
+  Prints extra debugging info if true.<br /><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>access:</b>&nbsp;&nbsp;</td><td>private</td>
+  </tr>
+</table>
+</div>
+
+  <br />
+	<div class="tags">
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td><b>Type:</b>&nbsp;&nbsp;</td>
+      <td>bool</td>
+    </tr>
+      </table>
+	</div><br /><br />
+	<div class="top">[ <a href="#top">Top</a> ]</div><br />
+</div><br />
+
+<hr />
+<a name="class_methods"></a>
+<h3>Class Methods</h3>
+<div class="tags">
+  <hr />
+	<a name="methodsetUpBeforeClass"></a>
+	<h3>static method setUpBeforeClass <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__forumtestsForumViewThreadTest.php.html#a28">28</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>static void setUpBeforeClass(
+)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+	
+		Set up the database for this test.<br /><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>access:</b>&nbsp;&nbsp;</td><td>public</td>
+  </tr>
+</table>
+</div>
+<br /><br />
+
+	
+        <div class="top">[ <a href="#top">Top</a> ]</div>
+  </div>
+
+  <hr />
+	<a name="methodgetTestPostData"></a>
+	<h3>method getTestPostData <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__forumtestsForumViewThreadTest.php.html#a272">272</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>array getTestPostData(
+db_info
+$db, int
+$p_id, [bool
+$p_get_children = false])</code>
+    </td></tr></table>
+    </td></tr></table><br />
+	
+		Get the thread data listed in $thread_display defined in forum-constants.php<br /><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>An array containing the thread data.  If $p_get_children == true  then it is an array of arrays containing each child thread's data.</td>
+  </tr>
+  <tr>
+    <td><b>access:</b>&nbsp;&nbsp;</td><td>private</td>
+  </tr>
+</table>
+</div>
+<br /><br />
+
+	
+        <h4>Parameters:</h4>
+    <div class="tags">
+    <table border="0" cellspacing="0" cellpadding="0">
+          <tr>
+        <td class="type">db_info&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>Global database link</td>
+      </tr>
+          <tr>
+        <td class="type">int&nbsp;&nbsp;</td>
+        <td><b>$p_id</b>&nbsp;&nbsp;</td>
+        <td>Id of the thread to get information about.</td>
+      </tr>
+          <tr>
+        <td class="type">bool&nbsp;&nbsp;</td>
+        <td><b>$p_get_children</b>&nbsp;&nbsp;</td>
+        <td>If true, get the information about the thread's  children rather than the thread itself.</td>
+      </tr>
+        </table>
+    </div><br />
+        <div class="top">[ <a href="#top">Top</a> ]</div>
+  </div>
+  <hr />
+	<a name="methodgetTestUserData"></a>
+	<h3>method getTestUserData <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__forumtestsForumViewThreadTest.php.html#a242">242</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>array getTestUserData(
+db_info
+$db, int
+$p_id)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+	
+		Get the data listed in $user_display defined in forum-constants for the  specified user.<br /><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>The data for the user.</td>
+  </tr>
+  <tr>
+    <td><b>access:</b>&nbsp;&nbsp;</td><td>public</td>
+  </tr>
+</table>
+</div>
+<br /><br />
+
+	
+        <h4>Parameters:</h4>
+    <div class="tags">
+    <table border="0" cellspacing="0" cellpadding="0">
+          <tr>
+        <td class="type">db_info&nbsp;&nbsp;</td>
+        <td><b>$db</b>&nbsp;&nbsp;</td>
+        <td>Global database link.</td>
+      </tr>
+          <tr>
+        <td class="type">int&nbsp;&nbsp;</td>
+        <td><b>$p_id</b>&nbsp;&nbsp;</td>
+        <td>The id of the user getting info on.</td>
+      </tr>
+        </table>
+    </div><br />
+        <div class="top">[ <a href="#top">Top</a> ]</div>
+  </div>
+  <hr />
+	<a name="methodproviderOrderBy"></a>
+	<h3>method providerOrderBy <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__forumtestsForumViewThreadTest.php.html#a225">225</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>array providerOrderBy(
+)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+	
+		Provides the data to test sort order.<br /><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>Values for testOrderBy</td>
+  </tr>
+  <tr>
+    <td><b>access:</b>&nbsp;&nbsp;</td><td>public</td>
+  </tr>
+</table>
+</div>
+<br /><br />
+
+	
+        <div class="top">[ <a href="#top">Top</a> ]</div>
+  </div>
+  <hr />
+	<a name="methodproviderThreadView"></a>
+	<h3>method providerThreadView <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__forumtestsForumViewThreadTest.php.html#a216">216</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>array providerThreadView(
+)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+	
+		Provides the data to test thread view script.<br /><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>return:</b>&nbsp;&nbsp;</td><td>Values for testThreadView testing</td>
+  </tr>
+  <tr>
+    <td><b>access:</b>&nbsp;&nbsp;</td><td>public</td>
+  </tr>
+</table>
+</div>
+<br /><br />
+
+	
+        <div class="top">[ <a href="#top">Top</a> ]</div>
+  </div>
+  <hr />
+	<a name="methodtestOrderBy"></a>
+	<h3>method testOrderBy <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__forumtestsForumViewThreadTest.php.html#a157">157</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>void testOrderBy(
+int
+$p_order)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+	
+		Tests if correct sort values are being set.<br /><br /><p>This does not test if the threads are returned or displayed in the proper  order.  It is assumed that the thread getting functions will properly sort  the threads and return them in the correct order to display.  This should  be tested in the testing suite for that function.</p><p>The following cases are tested:  <ul><li>Sort by oldest first.</li><li>Sort by newest first.</li><li>Sort by most helpful first.</li><li>Sort by most liked first.</li></ul></p><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>dataProvider:</b>&nbsp;&nbsp;</td><td>providerOrderBy</td>
+  </tr>
+  <tr>
+    <td><b>access:</b>&nbsp;&nbsp;</td><td>public</td>
+  </tr>
+</table>
+</div>
+<br /><br />
+
+	
+        <h4>Parameters:</h4>
+    <div class="tags">
+    <table border="0" cellspacing="0" cellpadding="0">
+          <tr>
+        <td class="type">int&nbsp;&nbsp;</td>
+        <td><b>$p_order</b>&nbsp;&nbsp;</td>
+        <td>The sort order testing.</td>
+      </tr>
+        </table>
+    </div><br />
+        <div class="top">[ <a href="#top">Top</a> ]</div>
+  </div>
+  <hr />
+	<a name="methodtestThreadView"></a>
+	<h3>method testThreadView <span class="smalllinenumber">[line <a href="../__filesource/fsource_development__forumtestsForumViewThreadTest.php.html#a65">65</a>]</span></h3>
+	<div class="function">
+    <table width="90%" border="0" cellspacing="0" cellpadding="1"><tr><td class="code_border">
+    <table width="100%" border="0" cellspacing="0" cellpadding="2"><tr><td class="code">
+		<code>void testThreadView(
+int
+$user_id_top, int
+$user_id_replies, int
+$thread_id)</code>
+    </td></tr></table>
+    </td></tr></table><br />
+	
+		Performs tests on thread-view.php.<br /><br /><p>Tests the following:  <ul><li>Root thread id is expected value</li><li>Expected number of replies are present</li><li>User data (Name, email, etc) matches expected</li><li>Thread data (Body, title, etc) matches expected</li><li>There were no fatal errors caught in the page (Using $error array)</li></ul></p><p>This test assumes the correct functionality of all data functions in  *data-query.php.<br /></p><p></p><br /><br /><br />
+<h4>Tags:</h4>
+<div class="tags">
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><b>dataProvider:</b>&nbsp;&nbsp;</td><td>providerThreadView</td>
+  </tr>
+  <tr>
+    <td><b>access:</b>&nbsp;&nbsp;</td><td>public</td>
+  </tr>
+</table>
+</div>
+<br /><br />
+
+	
+        <h4>Parameters:</h4>
+    <div class="tags">
+    <table border="0" cellspacing="0" cellpadding="0">
+          <tr>
+        <td class="type">int&nbsp;&nbsp;</td>
+        <td><b>$user_id_top</b>&nbsp;&nbsp;</td>
+        <td>Id of the user who posted top reply</td>
+      </tr>
+          <tr>
+        <td class="type">int&nbsp;&nbsp;</td>
+        <td><b>$user_id_replies</b>&nbsp;&nbsp;</td>
+        <td>Id of the user in the replys.  It is assumed  that only one user is in the replies.</td>
+      </tr>
+          <tr>
+        <td class="type">int&nbsp;&nbsp;</td>
+        <td><b>$thread_id</b>&nbsp;&nbsp;</td>
+        <td>Id of the root thread</td>
+      </tr>
+        </table>
+    </div><br />
+        <div class="top">[ <a href="#top">Top</a> ]</div>
+  </div>
+</div><br />
+
+
+        <div class="credit">
+		    <hr />
+		    Documentation generated on Wed, 05 May 2010 12:36:42 -0500 by <a href="http://www.phpdoc.org">phpDocumentor 1.4.3</a>
+	      </div>
+      </td></tr></table>
+    </td>
+  </tr>
+</table>
+
+</body>
+</html>
